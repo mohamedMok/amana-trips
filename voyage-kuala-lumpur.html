@@ -1,0 +1,656 @@
+<!-- AMANA TRIPS — Dossier de voyage PREMIUM : Kuala Lumpur (Malaisie) -->
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Voyage personnalisé premium à Kuala Lumpur — 24 au 31 août 2026. Programme jour par jour, mosquées, restaurants halal, spots photo, culture et carte interactive." />
+  <meta name="theme-color" content="#234045" />
+  <title>Voyage Kuala Lumpur — Amana Trips</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-R1YTBPE7ZH"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-R1YTBPE7ZH');
+  </script>
+</head>
+<body>
+
+  <svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs>
+    <g id="amana-seal-mark">
+      <circle cx="60" cy="60" r="57" fill="none" stroke="currentColor" stroke-width="2"/>
+      <circle cx="60" cy="60" r="49" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="2 4"/>
+      <path id="amana-seal-arc-top" d="M 18 60 A 42 42 0 0 1 102 60" fill="none"/>
+      <path id="amana-seal-arc-bot" d="M 102 60 A 42 42 0 0 1 18 60" fill="none"/>
+      <text font-family="'IBM Plex Mono', monospace" font-size="8.5" letter-spacing="3" fill="currentColor"><textPath href="#amana-seal-arc-top" startOffset="50%" text-anchor="middle">AMANA · TRIPS</textPath></text>
+      <text font-family="'IBM Plex Mono', monospace" font-size="7" letter-spacing="3" fill="currentColor"><textPath href="#amana-seal-arc-bot" startOffset="50%" text-anchor="middle">أمانة · CONFIANCE</textPath></text>
+      <g stroke="currentColor" stroke-width="1.4" fill="currentColor">
+        <polygon points="60,26 65,60 60,58 55,60"/><polygon points="60,94 55,60 60,62 65,60" opacity="0.75"/>
+        <polygon points="26,60 60,55 58,60 60,65" opacity="0.6"/><polygon points="94,60 60,65 62,60 60,55" opacity="0.6"/>
+        <polygon points="38,38 60,60 56,58 58,56" opacity="0.5"/><polygon points="82,82 60,60 64,62 62,64" opacity="0.5"/>
+        <polygon points="82,38 60,60 62,56 64,58" opacity="0.5"/><polygon points="38,82 60,60 58,64 56,62" opacity="0.5"/>
+      </g>
+      <circle cx="60" cy="60" r="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="60" cy="60" r="1.6" fill="currentColor"/>
+    </g>
+  </defs></svg>
+
+  <header class="site-header scrolled" id="siteHeader">
+    <div class="wrap header-inner">
+      <a href="index.html" class="brand" aria-label="Amana Trips — accueil">
+        <span class="brand-mark" aria-hidden="true">
+          <svg class="logo-mark" viewBox="0 0 120 124" width="42" height="43">
+            <path d="M60 14 A44 44 0 0 0 26 86" fill="none" stroke="#C1652F" stroke-width="4.5" stroke-linecap="round"/>
+            <path d="M60 14 A44 44 0 0 1 94 86" fill="none" stroke="#85B7EB" stroke-width="4.5" stroke-linecap="round"/>
+            <circle cx="60" cy="58" r="37" fill="none" stroke="#6B3F1D" stroke-width="1" stroke-dasharray="1.5 4.5" opacity="0.6"/>
+            <g stroke="#412402" stroke-width="0.4" stroke-linejoin="round">
+              <polygon points="82,36 60,58 58,54" fill="#C1652F" opacity="0.85"/><polygon points="38,36 60,58 62,54" fill="#C1652F" opacity="0.85"/>
+              <polygon points="82,80 60,58 58,62" fill="#C1652F" opacity="0.85"/><polygon points="38,80 60,58 62,62" fill="#C1652F" opacity="0.85"/>
+              <polygon points="60,22 57,58 60,58" fill="#8A4A22"/><polygon points="60,22 63,58 60,58" fill="#C1652F"/>
+              <polygon points="60,94 63,58 60,58" fill="#8A4A22"/><polygon points="60,94 57,58 60,58" fill="#C1652F"/>
+              <polygon points="24,58 60,55 60,58" fill="#8A4A22"/><polygon points="24,58 60,61 60,58" fill="#C1652F"/>
+              <polygon points="96,58 60,61 60,58" fill="#8A4A22"/><polygon points="96,58 60,55 60,58" fill="#C1652F"/>
+            </g>
+            <circle cx="60" cy="58" r="6" fill="#F3E9DA" stroke="#412402" stroke-width="2"/><circle cx="60" cy="58" r="1.8" fill="#412402"/>
+            <path d="M22 90 C 30 120 90 120 98 90 C 90 104 72 108 60 108 C 48 108 30 104 22 90 Z" fill="#6B3F1D"/>
+          </svg>
+        </span>
+        <span class="brand-word"><span class="brand-amana">Amana</span><span class="brand-trips">Trips</span></span>
+      </a>
+      <nav class="site-nav" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="voyages.html" aria-current="page">Voyages</a>
+        <a href="inspirations.html">Inspirations</a>
+        <a href="index.html#tarifs">Tarifs</a>
+      </nav>
+      <button class="btn btn-primary btn-sm header-cta" data-pdf>Télécharger en PDF</button>
+      <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="trip-hero">
+      <div class="wrap">
+        <span class="trip-flag" aria-hidden="true">🇲🇾</span>
+        <p class="eyebrow" style="color:#A0ADA4;margin-top:10px">Voyage Premium · Sur mesure</p>
+        <h1>Kuala Lumpur, Malaisie</h1>
+        <p class="trip-dates">24 → 31 août 2026 · 8 jours / 7 nuits · 2 voyageurs</p>
+        <blockquote class="trip-intro">
+          Entre gratte-ciel futuristes, mosquées majestueuses, nature luxuriante et gastronomie réputée — ce séjour a été conçu pour te faire découvrir la Malaisie sous son meilleur visage. Découverte, détente et expériences authentiques, avec une sélection d'adresses pensées pour toi.
+        </blockquote>
+        <div class="trip-actions">
+          <button class="btn btn-primary" data-pdf>Télécharger en PDF</button>
+          <button class="btn btn-ghost" data-match="Kuala Lumpur, Malaisie">Je veux un voyage comme celui-ci</button>
+        </div>
+        <dl class="trip-facts">
+          <div class="trip-fact"><dt>Durée</dt><dd>8 j / 7 nuits</dd></div>
+          <div class="trip-fact"><dt>Voyageurs</dt><dd>2 adultes</dd></div>
+          <div class="trip-fact"><dt>Budget estimé</dt><dd>1 900 – 2 400 €</dd></div>
+          <div class="trip-fact"><dt>Hébergement</dt><dd>Hôtel 4⭐ KLCC / Bukit Bintang</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="trip-gallery" aria-label="Aperçu en photos">
+      <figure class="photo-tile"><img loading="lazy" alt="Kuala Lumpur, quartier de Bukit Bintang" src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Bukit_Bintang_junction_in_2024_2.jpg/1280px-Bukit_Bintang_junction_in_2024_2.jpg" onerror="this.closest('.photo-tile').remove()"></figure>
+      <figure class="photo-tile"><img loading="lazy" alt="Grottes de Batu et leurs escaliers colorés" src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Batu_Caves_stairs_2022-05.jpg/1280px-Batu_Caves_stairs_2022-05.jpg" onerror="this.closest('.photo-tile').remove()"></figure>
+      <figure class="photo-tile"><img loading="lazy" alt="Mosquée Putra à Putrajaya" src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Masjid_Putra%2C_Putrajaya%2C_Malaysia.jpg/1280px-Masjid_Putra%2C_Putrajaya%2C_Malaysia.jpg" onerror="this.closest('.photo-tile').remove()"></figure>
+    </section>
+    <p class="photo-credit">Photos : Wikimedia Commons</p>
+
+    <div class="trip-body">
+
+      <section class="trip-section" id="programme">
+        <div class="wrap">
+          <h2 class="trip-h2"><span class="emoji">📅</span> Ton programme, jour par jour</h2>
+          <p class="trip-sub">8 journées pensées pour un bon rythme · saute directement au jour qui t'intéresse</p>
+
+          <nav class="day-nav" aria-label="Navigation jours">
+            <div class="day-nav-inner">
+              <a href="#jour-1"><span class="emoji">✈️</span> J1 · Arrivée</a>
+              <a href="#jour-2"><span class="emoji">🏙️</span> J2 · Petronas</a>
+              <a href="#jour-3"><span class="emoji">🛕</span> J3 · Batu Caves</a>
+              <a href="#jour-4"><span class="emoji">🕌</span> J4 · Culture</a>
+              <a href="#jour-5"><span class="emoji">🌸</span> J5 · Putrajaya</a>
+              <a href="#jour-6"><span class="emoji">🌄</span> J6 · Genting</a>
+              <a href="#jour-7"><span class="emoji">🛍️</span> J7 · Shopping</a>
+              <a href="#jour-8"><span class="emoji">✈️</span> J8 · Départ</a>
+            </div>
+          </nav>
+
+          <div class="timeline">
+
+            <div class="timeline-item" id="jour-1">
+              <p class="timeline-day">Jour 1 — 24 août</p>
+              <h3>Bienvenue à Kuala Lumpur ✈️</h3>
+              <p>Arrivée à Kuala Lumpur, transfert à l'hôtel et installation. Première découverte de <strong>Bukit Bintang</strong> — un quartier animé, ses restaurants, ses centres commerciaux et son ambiance nocturne.</p>
+              <a class="day-meal" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=De.Wan+1958+Kuala+Lumpur">
+                <span class="icon">🥇</span>
+                <span><span class="sub">Dîner conseillé</span><strong>De.Wan 1958</strong>Cuisine malaisienne raffinée — pour bien commencer le séjour.</span>
+              </a>
+              <div class="callout callout-tip">
+                <strong>Conseil de l'agence</strong>
+                Ne te couche pas immédiatement. Une promenade dans Bukit Bintang permet de ressentir l'énergie de Kuala Lumpur dès la première soirée.
+              </div>
+            </div>
+
+            <div class="timeline-item" id="jour-2">
+              <p class="timeline-day">Jour 2 — 25 août</p>
+              <h3>Les incontournables de KL 🏙️</h3>
+              <p>Journée consacrée aux symboles modernes de la capitale : <strong>Tours Petronas</strong> (Skybridge, vue panoramique, architecture), <strong>parc KLCC</strong> pour la balade et les fontaines, puis <strong>Aquaria KLCC</strong> — l'aquarium sous les tours.</p>
+              <div class="callout callout-photo">
+                <strong>Spot photo</strong>
+                Le parc KLCC offre l'une des plus belles vues sur les Tours Petronas.
+              </div>
+              <div class="callout callout-tip">
+                <strong>Meilleur moment</strong>
+                Reviens après le coucher du soleil pour admirer les tours illuminées.
+              </div>
+              <p><strong>Goûter</strong> : desserts à base de coco, banana cake malaisien, thé local.</p>
+            </div>
+
+            <div class="timeline-item" id="jour-3">
+              <p class="timeline-day">Jour 3 — 26 août</p>
+              <h3>Batu Caves 🛕</h3>
+              <p>Une journée dédiée à un lieu emblématique près de KL : les <strong>Grottes de Batu</strong> — escaliers colorés, statue dorée, grottes naturelles.</p>
+              <div class="callout callout-exclusive">
+                <strong>Expérience exclusive</strong>
+                Arrive avant 8h00 : moins de visiteurs, température plus agréable, meilleures photos. Le contraste avec la mi-journée est énorme.
+              </div>
+              <div class="callout callout-tip">
+                <strong>Respect culturel</strong>
+                Batu Caves est un site religieux hindou : tenue correcte, respect des fidèles, ne pas déranger les cérémonies. C'est aussi une belle occasion de découvrir la diversité religieuse de la Malaisie.
+              </div>
+            </div>
+
+            <div class="timeline-item" id="jour-4">
+              <p class="timeline-day">Jour 4 — 27 août</p>
+              <h3>Culture malaisienne 🕌</h3>
+              <p>Journée entre histoire, religion et quartiers traditionnels : <strong>Mosquée Nationale (Masjid Negara)</strong>, <strong>place Merdeka</strong> (lieu de l'indépendance, bâtiments coloniaux), <strong>Marché Central</strong> pour l'artisanat, puis <strong>Chinatown</strong> pour la street food et l'ambiance locale.</p>
+              <div class="callout callout-photo">
+                <strong>Spot photo</strong>
+                Place Merdeka au petit matin — les bâtiments coloniaux baignés d'une lumière chaude, sans la foule.
+              </div>
+              <p><strong>Fin de journée</strong> : pause dans un café local du quartier historique.</p>
+            </div>
+
+            <div class="timeline-item" id="jour-5">
+              <p class="timeline-day">Jour 5 — 28 août</p>
+              <h3>Putrajaya 🌸</h3>
+              <p>Excursion dans la capitale administrative — bâtiments futuristes, ponts, jardins. Point d'orgue : la <strong>Mosquée Putra</strong>, l'une des plus belles du pays (architecture rose, vue sur le lac, atmosphère paisible). Passage par le <strong>pont Seri Wawasan</strong>.</p>
+              <div class="callout callout-photo">
+                <strong>Spot photo secret</strong>
+                Magnifique au coucher du soleil, avec la mosquée qui se reflète dans le lac.
+              </div>
+            </div>
+
+            <div class="timeline-item" id="jour-6">
+              <p class="timeline-day">Jour 6 — 29 août</p>
+              <h3>Genting Highlands 🌄</h3>
+              <p>Une journée entre montagne et fraîcheur : <strong>téléphérique</strong>, vue panoramique, centres commerciaux. Une pause agréable loin de la chaleur de la ville.</p>
+              <div class="callout callout-tip">
+                <strong>Pause café</strong>
+                Un café avec vue sur les montagnes — le meilleur moment pour souffler.
+              </div>
+            </div>
+
+            <div class="timeline-item" id="jour-7">
+              <p class="timeline-day">Jour 7 — 30 août</p>
+              <h3>Shopping &amp; rooftop 🛍️</h3>
+              <p>Dernière journée complète. Shopping dans les grands centres :</p>
+              <ul class="pill-list" style="margin-top:8px">
+                <li><strong>Pavilion Kuala Lumpur</strong> — marques internationales</li>
+                <li><strong>Suria KLCC</strong> — au pied des Tours Petronas</li>
+                <li><strong>Berjaya Times Square</strong> — shopping &amp; loisirs</li>
+              </ul>
+              <div class="callout callout-exclusive">
+                <strong>Expérience recommandée</strong>
+                Termine le séjour par une soirée rooftop pour admirer les Tours Petronas illuminées depuis une terrasse en hauteur.
+              </div>
+            </div>
+
+            <div class="timeline-item" id="jour-8">
+              <p class="timeline-day">Jour 8 — 31 août</p>
+              <h3>Départ ✈️ (Hari Merdeka 🎉)</h3>
+              <p>Petit-déjeuner, derniers achats, transfert vers l'aéroport.</p>
+              <div class="callout callout-tip">
+                <strong>Bonus : fête nationale</strong>
+                Le 31 août, c'est <strong>Hari Merdeka</strong> — fête nationale de la Malaisie. Si ton vol est en fin de journée, profite des décorations nationales, de l'ambiance festive et des animations dans le centre-ville (autour de la place Merdeka).
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <section class="trip-section" id="carte">
+        <div class="wrap">
+          <h2 class="trip-h2"><span class="emoji">🗺️</span> La carte de ton voyage</h2>
+          <p class="trip-sub">Tous les lieux du programme, au même endroit</p>
+          <div id="tripMap"></div>
+          <div class="map-legend">
+            <span><span class="legend-dot" style="background:#3D666A"></span> Activités &amp; visites</span>
+            <span><span class="legend-dot" style="background:#758A64"></span> Mosquées</span>
+            <span><span class="legend-dot" style="background:#C1652F"></span> Restaurants halal</span>
+            <span class="zoom-hint" style="color:var(--bleu-dusk)">Clique sur la carte pour zoomer à la molette.</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="trip-section" id="mosquees">
+        <div class="wrap">
+          <h2 class="trip-h2"><span class="emoji">🕌</span> Mosquées incontournables</h2>
+          <p class="trip-sub">Repérées, situées sur la carte · avis Google Maps</p>
+          <div class="trip-grid-2">
+            <a class="info-card" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Masjid+Negara+Kuala+Lumpur"><h3>Masjid Negara</h3><p>La Mosquée Nationale — capacité de plus de 15 000 fidèles, symbole religieux majeur de KL.</p><span class="gmaps-link">Avis Google Maps ↗</span></a>
+            <a class="info-card" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Masjid+Wilayah+Kuala+Lumpur"><h3>Masjid Wilayah</h3><p>Une des plus belles mosquées modernes — architecture d'inspiration ottomane.</p><span class="gmaps-link">Avis Google Maps ↗</span></a>
+            <a class="info-card" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Masjid+Jamek+Kuala+Lumpur"><h3>Masjid Jamek</h3><p>Une mosquée historique au centre-ville, l'une des plus anciennes de KL.</p><span class="gmaps-link">Avis Google Maps ↗</span></a>
+            <a class="info-card" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Masjid+Putra+Putrajaya"><h3>Mosquée Putra (Putrajaya)</h3><p>L'une des plus belles d'Asie, architecture rose face au lac.</p><span class="gmaps-link">Avis Google Maps ↗</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="trip-section" id="restaurants">
+        <div class="wrap">
+          <h2 class="trip-h2"><span class="emoji">🍽️</span> Nos restaurants halal préférés</h2>
+          <p class="trip-sub">Adresses testées · clique pour les avis Google</p>
+          <div class="trip-grid-3">
+            <a class="info-card" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=De.Wan+1958+Kuala+Lumpur"><h3>🥇 De.Wan 1958</h3><p class="stars">★★★★★</p><p>Cuisine malaisienne raffinée. À goûter : Nasi Lemak, Rendang, Satay.</p><span class="gmaps-link">Avis Google Maps ↗</span></a>
+            <a class="info-card" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Restoran+Rebung+Kuala+Lumpur"><h3>🥈 Restoran Rebung</h3><p>Cuisine traditionnelle malaisienne, très réputée.</p><span class="gmaps-link">Avis Google Maps ↗</span></a>
+            <a class="info-card" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Village+Park+Restaurant+Petaling+Jaya"><h3>🥉 Village Park</h3><p>Très connu pour son <strong>Nasi Lemak</strong> — l'un des meilleurs de la région.</p><span class="gmaps-link">Avis Google Maps ↗</span></a>
+            <a class="info-card" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Nasi+Kandar+Pelita+Kuala+Lumpur"><h3>⭐ Nasi Kandar Pelita</h3><p>Riz accompagné de plusieurs currys · ouvert 24h/24.</p><span class="gmaps-link">Avis Google Maps ↗</span></a>
+            <a class="info-card" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Madam+Kwan%27s+Kuala+Lumpur"><h3>⭐ Madam Kwan's</h3><p>Cuisine malaisienne populaire — excellent rapport qualité/prix.</p><span class="gmaps-link">Avis Google Maps ↗</span></a>
+          </div>
+
+          <h3 class="trip-h2" style="margin-top:36px;font-size:22px"><span class="emoji">🍛</span> Spécialités halal à goûter</h3>
+          <div class="trip-grid-3" style="margin-top:12px">
+            <div class="info-card"><h3>🍚 Nasi Lemak</h3><p>Le plat national : riz au lait de coco, sambal épicé, œuf, cacahuètes, accompagnements variés.</p></div>
+            <div class="info-card"><h3>🍢 Satay</h3><p>Brochettes grillées servies avec une sauce aux cacahuètes.</p></div>
+            <div class="info-card"><h3>🍜 Laksa</h3><p>Soupe de nouilles épicée, différentes variantes selon les régions.</p></div>
+            <div class="info-card"><h3>🍝 Mee Goreng</h3><p>Nouilles sautées aux légumes et aux épices.</p></div>
+            <div class="info-card"><h3>🫓 Roti Canai</h3><p>Pain plat croustillant servi avec une sauce curry.</p></div>
+            <div class="info-card"><h3>🥩 Rendang</h3><p>Viande mijotée au lait de coco, épices et herbes aromatiques — un grand classique.</p></div>
+          </div>
+
+          <h3 class="trip-h2" style="margin-top:36px;font-size:22px"><span class="emoji">🍳</span> Petits-déjeuners &amp; goûters</h3>
+          <div class="trip-grid-3" style="margin-top:12px">
+            <div class="info-card"><h3>🥥 Nasi Lemak (petit-déj)</h3><p>Comme les habitants le font — au petit-déjeuner ou au déjeuner.</p></div>
+            <div class="info-card"><h3>🫓 Roti Canai</h3><p>Pain plat servi avec une sauce curry, un classique matinal.</p></div>
+            <div class="info-card"><h3>☕ Teh Tarik</h3><p>Thé au lait préparé avec une technique spectaculaire — le geste vaut le déplacement.</p></div>
+            <div class="info-card"><h3>🥥 Cendol</h3><p>Dessert frais : glace pilée, lait de coco, sucre de palme.</p></div>
+            <div class="info-card"><h3>🍌 Pisang Goreng</h3><p>Bananes frites croustillantes — le petit plaisir de rue.</p></div>
+            <div class="info-card"><h3>🍡 Kuih</h3><p>Petites pâtisseries traditionnelles à base de coco, pandan et riz.</p></div>
+          </div>
+
+          <h3 class="trip-h2" style="margin-top:36px;font-size:22px"><span class="emoji">☕</span> Cafés incontournables</h3>
+          <div class="trip-grid-2" style="margin-top:12px">
+            <a class="info-card" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Feeka+Coffee+Roasters+Kuala+Lumpur"><h3>Feeka Coffee Roasters</h3><p>Boissons artisanales, brunchs, ambiance moderne.</p><span class="gmaps-link">Avis Google Maps ↗</span></a>
+            <a class="info-card" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=VCR+Cafe+Kuala+Lumpur"><h3>VCR Café</h3><p>Café, desserts, pause parfaite après une journée de visite.</p><span class="gmaps-link">Avis Google Maps ↗</span></a>
+            <a class="info-card" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Merchant%27s+Lane+Kuala+Lumpur"><h3>Merchant's Lane</h3><p>Café à la déco originale, dans le quartier historique.</p><span class="gmaps-link">Avis Google Maps ↗</span></a>
+            <a class="info-card" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=The+Red+Beanbag+Kuala+Lumpur"><h3>The Red Beanbag</h3><p>Une bonne adresse pour un petit-déjeuner ou un brunch.</p><span class="gmaps-link">Avis Google Maps ↗</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="trip-section" id="spots">
+        <div class="wrap">
+          <h2 class="trip-h2"><span class="emoji">📸</span> Les plus beaux spots photo</h2>
+          <p class="trip-sub">Nos coups de cœur, avec l'heure idéale quand c'est possible</p>
+          <div class="spots-list">
+            <div class="spot-item"><strong>Tours Petronas</strong> — après le coucher du soleil, illuminées</div>
+            <div class="spot-item"><strong>KL Tower</strong> — vue panoramique 360°</div>
+            <div class="spot-item"><strong>Saloma Link Bridge</strong> — le soir, vue sur les Petronas</div>
+            <div class="spot-item"><strong>Batu Caves</strong> — avant 8h, lumière du matin</div>
+            <div class="spot-item"><strong>Place Merdeka</strong> — au lever du soleil</div>
+            <div class="spot-item"><strong>Putrajaya</strong> — coucher de soleil sur la mosquée Putra</div>
+            <div class="spot-item"><strong>Thean Hou Temple</strong> — vue panoramique, ambiance paisible</div>
+            <div class="spot-item"><strong>Kampung Baru</strong> — contraste maisons traditionnelles / gratte-ciel</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="trip-section" id="secret">
+        <div class="wrap">
+          <h2 class="trip-h2"><span class="emoji">💎</span> Adresses secrètes de l'agence</h2>
+          <p class="trip-sub">Les endroits qu'on aime, en dehors des sentiers battus</p>
+          <div class="trip-grid-2">
+            <div class="info-card"><h3>✨ Saloma Link Bridge</h3><p>Un pont moderne illuminé le soir. Vue spectaculaire sur les Tours Petronas — très beau après la tombée de la nuit.</p></div>
+            <div class="info-card"><h3>✨ Thean Hou Temple</h3><p>Un temple perché sur une colline : architecture magnifique, vue panoramique, ambiance paisible.</p></div>
+            <div class="info-card"><h3>✨ Kampung Baru</h3><p>Un quartier traditionnel malais au milieu des gratte-ciel — maisons traditionnelles, cuisine familiale, mode de vie local.</p></div>
+            <div class="info-card"><h3>✨ River of Life</h3><p>Une promenade agréable en soirée : les jeux de lumière mettent en valeur les bâtiments historiques.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="trip-section" id="moments">
+        <div class="wrap">
+          <h2 class="trip-h2"><span class="emoji">🌅</span> Les meilleurs moments de la journée</h2>
+          <div class="trip-grid-2" style="margin-top:12px">
+            <div class="info-card"><h3>🌄 Lever du soleil</h3><p><strong>Parc KLCC</strong> — une promenade calme avec vue sur les Tours Petronas.</p></div>
+            <div class="info-card"><h3>🥐 Petit-déjeuner</h3><p><strong>VCR Café</strong> — pour découvrir une version moderne du café malaisien.</p></div>
+            <div class="info-card"><h3>🌇 Coucher du soleil</h3><p><strong>Saloma Link Bridge</strong> — une des plus belles vues sur les Tours Petronas.</p></div>
+            <div class="info-card"><h3>🌃 Soirée</h3><p><strong>Kampung Baru</strong> — quartier traditionnel au cœur de la ville, cuisine locale et vue sur les gratte-ciel.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="trip-section" id="culture">
+        <div class="wrap">
+          <h2 class="trip-h2"><span class="emoji">☪️</span> Aller plus loin — culture &amp; adab</h2>
+          <p class="trip-sub">Comprendre où l'on met les pieds rend le voyage tellement plus riche</p>
+
+          <div class="culture-block">
+            <h3>Histoire de l'islam en Malaisie</h3>
+            <p>L'islam est arrivé dans la péninsule malaise principalement entre le <strong>XIIIᵉ et le XVᵉ siècle</strong>, grâce aux commerçants musulmans venus d'<strong>Arabie, d'Inde, de Perse</strong> et d'Asie du Sud-Est. Le développement de l'islam est fortement lié au <strong>commerce maritime dans le détroit de Malacca</strong>.</p>
+
+            <h3>L'islam et l'identité malaise</h3>
+            <p>Aujourd'hui, l'islam occupe une place importante dans la culture malaisienne : mosquées modernes et historiques, grande culture halal, forte tradition familiale et communautaire. Les musulmans représentent une grande partie de la population, notamment parmi les Malais.</p>
+
+            <h3>Madhhab suivi</h3>
+            <p>La majorité des musulmans malaisiens suivent le <strong>madhhab shafi'ite</strong>. Cette école juridique est très présente en Asie du Sud-Est (Malaisie, Indonésie, Brunei, certaines régions de Thaïlande) — elle influence les pratiques religieuses, les habitudes dans les mosquées et certains aspects culturels.</p>
+          </div>
+
+          <h3 class="trip-h2" style="margin-top:36px;font-size:22px"><span class="emoji">🤍</span> Adab &amp; comportement</h3>
+          <p class="trip-sub" style="margin-top:0">La Malaisie est un pays multiculturel — Malais 🇲🇾, Chinois malaisiens 🇨🇳, Indiens malaisiens 🇮🇳. Respect et politesse sont essentiels.</p>
+          <div class="adab-grid" style="margin-top:12px">
+            <div class="adab-card">
+              <span class="adab-icon">🕌</span>
+              <h3>Dans les mosquées</h3>
+              <ul>
+                <li>Tenue couvrante</li>
+                <li>Retirer ses chaussures</li>
+                <li>Respecter les espaces de prière</li>
+                <li>Garder une voix calme</li>
+                <li>Demander avant de photographier</li>
+              </ul>
+            </div>
+            <div class="adab-card">
+              <span class="adab-icon">🚶</span>
+              <h3>Dans les rues</h3>
+              <ul>
+                <li>Être souriant et respectueux</li>
+                <li>Respecter les différences culturelles</li>
+                <li>Éviter les comportements trop démonstratifs</li>
+                <li>Patience dans les lieux touristiques</li>
+              </ul>
+            </div>
+            <div class="adab-card">
+              <span class="adab-icon">🍽️</span>
+              <h3>Dans les restaurants</h3>
+              <ul>
+                <li>Respecter les habitudes locales</li>
+                <li>Découvrir les spécialités avec curiosité</li>
+                <li>Éviter de gaspiller</li>
+              </ul>
+            </div>
+          </div>
+
+          <h3 class="trip-h2" style="margin-top:36px;font-size:22px"><span class="emoji">🗣️</span> Quelques mots utiles</h3>
+          <div class="phrase-grid" style="margin-top:12px">
+            <div class="phrase-card"><p class="phrase-fr">Bonjour (matin)</p><p class="phrase-local">Selamat pagi</p></div>
+            <div class="phrase-card"><p class="phrase-fr">Merci</p><p class="phrase-local">Terima kasih</p></div>
+            <div class="phrase-card"><p class="phrase-fr">S'il te plaît</p><p class="phrase-local">Tolong</p></div>
+            <div class="phrase-card"><p class="phrase-fr">Combien ?</p><p class="phrase-local">Berapa?</p></div>
+            <div class="phrase-card"><p class="phrase-fr">Halal</p><p class="phrase-local">Halal</p></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="trip-section" id="prieres">
+        <div class="wrap">
+          <h2 class="trip-h2"><span class="emoji">🕌</span> Horaires de prière</h2>
+          <p class="trip-sub">Kuala Lumpur · 24 → 31 août 2026 (approximatifs)</p>
+          <div class="prayer-scroll">
+            <table class="prayer-table">
+              <thead><tr><th>Date</th><th>Fajr</th><th>Dhuhr</th><th>Asr</th><th>Maghrib</th><th>Isha</th></tr></thead>
+              <tbody>
+                <tr><td>24 août</td><td>05h59</td><td>13h18</td><td>16h42</td><td>19h23</td><td>20h34</td></tr>
+                <tr><td>25 août</td><td>05h59</td><td>13h18</td><td>16h42</td><td>19h22</td><td>20h33</td></tr>
+                <tr><td>26 août</td><td>06h00</td><td>13h17</td><td>16h41</td><td>19h21</td><td>20h32</td></tr>
+                <tr><td>27 août</td><td>06h00</td><td>13h17</td><td>16h40</td><td>19h20</td><td>20h31</td></tr>
+                <tr><td>28 août</td><td>06h00</td><td>13h17</td><td>16h40</td><td>19h19</td><td>20h30</td></tr>
+                <tr><td>29 août</td><td>06h01</td><td>13h16</td><td>16h39</td><td>19h18</td><td>20h29</td></tr>
+                <tr><td>30 août</td><td>06h01</td><td>13h16</td><td>16h39</td><td>19h17</td><td>20h28</td></tr>
+                <tr><td>31 août</td><td>06h02</td><td>13h16</td><td>16h38</td><td>19h16</td><td>20h27</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section class="trip-section" id="vols">
+        <div class="wrap">
+          <h2 class="trip-h2"><span class="emoji">✈️</span> Billets d'avion</h2>
+          <p class="trip-sub">Paris CDG → Kuala Lumpur (KUL)</p>
+          <div class="trip-grid-2">
+            <div><p><strong>Compagnies recommandées :</strong></p><ul class="pill-list"><li>Malaysia Airlines ⭐⭐⭐⭐⭐</li><li>Qatar Airways</li><li>Emirates</li><li>Turkish Airlines</li><li>Etihad Airways</li></ul></div>
+            <div><dl class="trip-facts" style="grid-template-columns:1fr 1fr;margin-top:0"><div class="trip-fact"><dt>Prix moyen A/R</dt><dd>650 – 900 € / pers.</dd></div><div class="trip-fact"><dt>Durée</dt><dd>15 – 17 h (1 escale)</dd></div></dl></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="trip-section" id="meteo">
+        <div class="wrap">
+          <h2 class="trip-h2"><span class="emoji">🌤️</span> Météo &amp; température</h2>
+          <p class="trip-sub">Climat tropical — chaud et humide</p>
+          <div class="trip-grid-2">
+            <div><dl class="trip-facts" style="grid-template-columns:repeat(3,1fr);margin-top:0"><div class="trip-fact"><dt>☀️ Matin</dt><dd>25°C</dd></div><div class="trip-fact"><dt>☀️ Après-midi</dt><dd>32°C</dd></div><div class="trip-fact"><dt>🌙 Soir</dt><dd>27°C</dd></div></dl></div>
+            <div><p><strong>À prévoir :</strong></p><ul class="pill-list"><li>Casquette</li><li>Lunettes de soleil</li><li>Crème solaire</li><li>Parapluie</li><li>Gourde</li><li>Vêtements légers</li></ul></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="trip-section" id="budget">
+        <div class="wrap">
+          <h2 class="trip-h2"><span class="emoji">💰</span> Budget conseillé sur place</h2>
+          <p class="trip-sub">Ordres de grandeur pour deux personnes</p>
+          <div class="budget-grid">
+            <div class="budget-card"><span class="icon">🍽️</span><div class="label">Repas</div><div class="amount">5 – 25 €</div></div>
+            <div class="budget-card"><span class="icon">🚇</span><div class="label">Métro / LRT</div><div class="amount">0,50 – 1,50 €</div></div>
+            <div class="budget-card"><span class="icon">🚕</span><div class="label">Grab</div><div class="amount">3 – 12 €</div></div>
+            <div class="budget-card"><span class="icon">🎁</span><div class="label">Souvenirs</div><div class="amount">60 – 200 €</div></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="trip-section" id="pratique">
+        <div class="wrap">
+          <div class="trip-grid-2">
+            <div>
+              <h2 class="trip-h2"><span class="emoji">🚆</span> Se déplacer</h2>
+              <p class="trip-sub">Ville facile à explorer</p>
+              <ul class="pill-list"><li>MRT / LRT</li><li>Monorail</li><li>Bus</li><li>Grab (type Uber)</li></ul>
+              <div class="callout callout-tip" style="margin-top:14px">
+                <strong>Grab, fortement recommandé</strong>
+                Prix affiché à l'avance, paiement simple, plus sûr que certains taxis classiques.
+              </div>
+            </div>
+            <div>
+              <h2 class="trip-h2"><span class="emoji">💱</span> Monnaie</h2>
+              <p class="trip-sub">Ringgit malaisien (MYR)</p>
+              <p>1 € ≈ <strong>5 MYR</strong> (variable). Cartes bancaires acceptées presque partout — garde un peu d'espèces pour les marchés.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="trip-section" id="apps">
+        <div class="wrap">
+          <h2 class="trip-h2"><span class="emoji">📱</span> Applications utiles</h2>
+          <ul class="pill-list"><li>📱 Grab</li><li>📱 Google Maps</li><li>🕌 Muslim Pro</li><li>📱 Google Traduction</li><li>💱 XE Currency</li></ul>
+        </div>
+      </section>
+
+      <section class="trip-section" id="arnaques">
+        <div class="wrap">
+          <h2 class="trip-h2"><span class="emoji">🚨</span> Arnaques à éviter</h2>
+          <p class="trip-sub">Les classiques, à connaître pour ne pas se faire avoir</p>
+          <ul class="scam-list">
+            <li><strong>Faux taxis à l'aéroport</strong> — utilise Grab ou la file officielle.</li>
+            <li><strong>Cartes SIM vendues à prix excessifs</strong> — compare avant d'acheter dans les kiosques touristiques.</li>
+            <li><strong>Faux guides près des sites</strong> — un « non merci » ferme et on continue.</li>
+            <li><strong>Prix gonflés dans certains marchés touristiques</strong> — négocie toujours avec le sourire.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="trip-section" id="infos">
+        <div class="wrap">
+          <h2 class="trip-h2"><span class="emoji">⚠️</span> Bon à savoir avant de partir</h2>
+          <ul class="check-list">
+            <li>Passeport valable au moins 6 mois</li>
+            <li>L'anglais est largement parlé</li>
+            <li>Monnaie : Ringgit malaisien (MYR)</li>
+            <li>Eau en bouteille recommandée</li>
+            <li>Respecter les règles vestimentaires dans les lieux religieux</li>
+            <li>Adaptateur électrique (prises type G)</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="trip-section" id="valise">
+        <div class="wrap">
+          <h2 class="trip-h2"><span class="emoji">🎒</span> La valise idéale</h2>
+          <ul class="check-list">
+            <li>Passeport</li><li>Adaptateur type G</li><li>Batterie externe</li>
+            <li>Casquette &amp; crème solaire</li><li>Gourde</li><li>Chaussures confortables</li>
+            <li>Petit sac à dos</li><li>Parapluie léger</li><li>Vêtements légers et respirants</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="trip-section" id="agence">
+        <div class="wrap">
+          <h2 class="trip-h2"><span class="emoji">💎</span> Un dernier mot</h2>
+          <div class="callout callout-exclusive">
+            <strong>Le conseil exclusif d'Amana</strong>
+            « Kuala Lumpur ne se résume pas aux Tours Petronas. Prends le temps de découvrir les quartiers traditionnels, de discuter avec les habitants, de goûter un Teh Tarik préparé devant toi, et de terminer une journée face aux tours illuminées. Ce sont souvent les moments simples qui deviennent les plus beaux souvenirs. »
+          </div>
+          <div class="agence-word">
+            <p>Toute l'équipe te souhaite un excellent séjour en Malaisie.</p>
+            <p>Ce voyage sera une immersion entre <strong>modernité des grandes villes 🏙️</strong>, <strong>spiritualité et architecture islamique 🕌</strong>, <strong>nature tropicale 🌿</strong>, <strong>gastronomie halal riche 🍛</strong> et <strong>rencontres humaines 🤝</strong>.</p>
+            <p>Prends le temps de découvrir, de goûter et de profiter de chaque instant.</p>
+            <p class="signature">Bon voyage 🇲🇾✈️ — L'équipe Amana Trips</p>
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+    <div class="wrap">
+      <a class="carnet-teaser" href="carnet.html?voyage=kuala-lumpur">
+        <span class="teaser-icon" aria-hidden="true">📖</span>
+        <div>
+          <h3>Ton carnet de souvenirs</h3>
+          <p>Note tes meilleurs moments à ton retour — six questions, sauvegardé sur ton navigateur.</p>
+        </div>
+        <span class="arrow">Ouvrir →</span>
+      </a>
+    </div>
+
+    <section class="trip-cta">
+      <div class="wrap">
+        <div class="confirm-seal" data-seal-big aria-hidden="true" style="width:88px;height:88px;margin:0 auto 18px;color:var(--or-muet)"></div>
+        <h2>Envie de ce voyage, ou d'un sur mesure ?</h2>
+        <p>On adapte tout à ton groupe, tes dates et ton budget. Réponse dans l'heure, proposition complète sous 24&nbsp;h.</p>
+        <button class="btn btn-primary" data-match="Kuala Lumpur, Malaisie">Demander ce voyage</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="brand-word footer-word"><span class="brand-amana">Amana</span><span class="brand-trips">Trips</span></span>
+          <p>Le voyage qu'on te confie, en toute confiance.<br>Réponse dans l'heure · proposition sous 24&nbsp;h.</p>
+          <div class="footer-social">
+            <a href="https://instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"/></svg></a>
+            <a href="https://tiktok.com/" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M16.5 3c.3 2.1 1.5 3.5 3.5 3.7v2.4c-1.3.1-2.5-.3-3.6-1v5.9c0 3.2-2.4 5.5-5.4 5.5C8 21.4 6 19.3 6 16.6c0-2.8 2.3-4.9 5.2-4.6v2.5c-.4-.1-.9-.2-1.3-.1-1.2.2-2 1.1-1.9 2.4.1 1.2 1.1 2 2.3 1.9 1.3-.1 2.1-1.1 2.1-2.5V3h2.1Z"/></svg></a>
+            <a href="mailto:mebroukhafsaa@gmail.com,info@mohamedmokhtari.com" aria-label="Email"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
+          </div>
+        </div>
+        <nav class="footer-links" aria-label="Pied de page">
+          <p class="footer-col-title">Explorer</p>
+          <a href="voyages.html">Voyages</a><a href="inspirations.html">Inspirations</a><a href="index.html#tarifs">Tarifs</a>
+        </nav>
+        <nav class="footer-links" aria-label="Commencer">
+          <p class="footer-col-title">Commencer</p>
+          <a href="#" data-open="parcours3">Demander un voyage</a><a href="mailto:mebroukhafsaa@gmail.com,info@mohamedmokhtari.com">Nous écrire</a>
+        </nav>
+      </div>
+      <div class="footer-bottom"><p>© <span id="year"></span> Amana Trips — Tous droits réservés.</p><a href="mentions-legales.html">Mentions légales</a></div>
+    </div>
+  </footer>
+
+  <div class="modal-overlay" id="parcours3" role="dialog" aria-modal="true" aria-labelledby="p3Title" hidden>
+    <div class="modal-card ticket">
+      <span class="ticket-perf" aria-hidden="true"></span>
+      <button class="modal-close" data-close aria-label="Fermer">✕</button>
+      <div class="modal-body">
+        <p class="ticket-ref">DEMANDE — SUR-MESURE</p>
+        <h2 id="p3Title" class="modal-title">Raconte-nous ton voyage</h2>
+        <p class="modal-lead">On te répond dans l'heure, avec ta proposition complète sous 24&nbsp;h.</p>
+        <form id="surMesureForm" class="form-grid" novalidate>
+          <label class="field"><span>Prénom</span><input type="text" name="nom" required autocomplete="given-name" /></label>
+          <label class="field"><span>Email</span><input type="email" name="email" required autocomplete="email" /></label>
+          <label class="field"><span>Nombre de personnes</span><input type="number" name="personnes" min="1" placeholder="Ex : 4" /></label>
+          <label class="field"><span>Destination</span><input type="text" name="destination" placeholder="Ou « je ne sais pas encore »" /></label>
+          <label class="field"><span>Budget approximatif</span><input type="text" name="budget" placeholder="Ex : 800 € / personne" /></label>
+          <label class="field"><span>Type d'hébergement</span><select name="hebergement"><option value="">Choisir…</option><option>Hôtel</option><option>Location</option><option>Peu importe</option></select></label>
+          <label class="field field-full"><span>Formule souhaitée</span><select name="offre"><option value="">Je ne sais pas encore</option><option>Essentiel — 49 €</option><option>Sur-Mesure — 99 €</option></select></label>
+          <label class="field field-full"><span>Tes envies &amp; contraintes</span><textarea name="message" rows="4" placeholder="Rythme enfant, accessibilité, occasion spéciale, ambiance recherchée…"></textarea></label>
+          <button type="submit" class="btn btn-primary btn-block">Envoyer ma demande</button>
+        </form>
+      </div>
+    </div>
+  </div>
+  <div class="confirm-overlay" id="confirmOverlay" role="dialog" aria-modal="true" aria-labelledby="confirmTitle" hidden>
+    <div class="confirm-inner">
+      <div class="confirm-seal" data-seal-big aria-hidden="true"></div>
+      <h2 id="confirmTitle" class="confirm-title">Ta demande est scellée.</h2>
+      <p class="confirm-text" id="confirmText">Tu reçois ta proposition sous 24&nbsp;h. On t'a envoyé une confirmation par email.</p>
+      <button class="btn btn-outline" data-close>Fermer</button>
+    </div>
+  </div>
+
+  <script>
+    window.AMANA_TRIP = {
+      center: [3.14, 101.70], zoom: 11,
+      places: [
+        { name: "Bukit Bintang & Pavilion", cat: "activite", day: 1, coords: [3.1468, 101.7113] },
+        { name: "Tours Petronas / KLCC", cat: "activite", day: 2, coords: [3.1578, 101.7117] },
+        { name: "Aquaria KLCC", cat: "activite", day: 2, coords: [3.1533, 101.7127] },
+        { name: "Grottes de Batu", cat: "activite", day: 3, coords: [3.2379, 101.6840] },
+        { name: "Place Merdeka", cat: "activite", day: 4, coords: [3.1479, 101.6934] },
+        { name: "Marché Central", cat: "activite", day: 4, coords: [3.1457, 101.6958] },
+        { name: "Chinatown (Petaling St.)", cat: "activite", day: 4, coords: [3.1439, 101.6986] },
+        { name: "Lac de Putrajaya", cat: "activite", day: 5, coords: [2.9300, 101.6800] },
+        { name: "Genting Highlands", cat: "activite", day: 6, coords: [3.4230, 101.7930] },
+        { name: "Saloma Link Bridge", cat: "activite", day: 7, coords: [3.1651, 101.7089] },
+        { name: "Kampung Baru", cat: "activite", day: 7, coords: [3.1650, 101.7000] },
+        { name: "Thean Hou Temple", cat: "activite", day: 7, coords: [3.1236, 101.6839] },
+        { name: "Masjid Negara", cat: "mosquee", coords: [3.1417, 101.6918] },
+        { name: "Masjid Wilayah", cat: "mosquee", coords: [3.1722, 101.6636] },
+        { name: "Masjid Jamek", cat: "mosquee", coords: [3.1493, 101.6957] },
+        { name: "Masjid Putra (Putrajaya)", cat: "mosquee", coords: [2.9450, 101.6910] },
+        { name: "De.Wan 1958", cat: "restaurant", coords: [3.1580, 101.7120] },
+        { name: "Village Park (Nasi Lemak)", cat: "restaurant", coords: [3.1332, 101.6255] },
+        { name: "Nasi Kandar Pelita", cat: "restaurant", coords: [3.1607, 101.7208] },
+        { name: "Madam Kwan's (Pavilion)", cat: "restaurant", coords: [3.1490, 101.7131] },
+        { name: "Restoran Rebung", cat: "restaurant", coords: [3.1360, 101.6790] }
+      ]
+    };
+  </script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="script.js"></script>
+  <script src="voyages.js"></script>
+</body>
+</html>

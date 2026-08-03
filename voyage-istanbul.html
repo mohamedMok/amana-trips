@@ -1,0 +1,653 @@
+<!-- AMANA TRIPS — Dossier de voyage PREMIUM : Istanbul (Turquie) -->
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Voyage personnalisé premium à Istanbul — 17 au 24 août 2026. Programme jour par jour, mosquées, restaurants halal, spots photo, culture ottomane et carte interactive." />
+  <meta name="theme-color" content="#234045" />
+  <title>Voyage Istanbul — Amana Trips</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-R1YTBPE7ZH"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-R1YTBPE7ZH');
+  </script>
+</head>
+<body>
+
+  <svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs>
+    <g id="amana-seal-mark">
+      <circle cx="60" cy="60" r="57" fill="none" stroke="currentColor" stroke-width="2"/>
+      <circle cx="60" cy="60" r="49" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="2 4"/>
+      <path id="amana-seal-arc-top" d="M 18 60 A 42 42 0 0 1 102 60" fill="none"/>
+      <path id="amana-seal-arc-bot" d="M 102 60 A 42 42 0 0 1 18 60" fill="none"/>
+      <text font-family="'IBM Plex Mono', monospace" font-size="8.5" letter-spacing="3" fill="currentColor"><textPath href="#amana-seal-arc-top" startOffset="50%" text-anchor="middle">AMANA · TRIPS</textPath></text>
+      <text font-family="'IBM Plex Mono', monospace" font-size="7" letter-spacing="3" fill="currentColor"><textPath href="#amana-seal-arc-bot" startOffset="50%" text-anchor="middle">أمانة · CONFIANCE</textPath></text>
+      <g stroke="currentColor" stroke-width="1.4" fill="currentColor">
+        <polygon points="60,26 65,60 60,58 55,60"/><polygon points="60,94 55,60 60,62 65,60" opacity="0.75"/>
+        <polygon points="26,60 60,55 58,60 60,65" opacity="0.6"/><polygon points="94,60 60,65 62,60 60,55" opacity="0.6"/>
+        <polygon points="38,38 60,60 56,58 58,56" opacity="0.5"/><polygon points="82,82 60,60 64,62 62,64" opacity="0.5"/>
+        <polygon points="82,38 60,60 62,56 64,58" opacity="0.5"/><polygon points="38,82 60,60 58,64 56,62" opacity="0.5"/>
+      </g>
+      <circle cx="60" cy="60" r="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="60" cy="60" r="1.6" fill="currentColor"/>
+    </g>
+  </defs></svg>
+
+  <header class="site-header scrolled" id="siteHeader">
+    <div class="wrap header-inner">
+      <a href="index.html" class="brand" aria-label="Amana Trips — accueil">
+        <span class="brand-mark" aria-hidden="true">
+          <svg class="logo-mark" viewBox="0 0 120 124" width="42" height="43">
+            <path d="M60 14 A44 44 0 0 0 26 86" fill="none" stroke="#C1652F" stroke-width="4.5" stroke-linecap="round"/>
+            <path d="M60 14 A44 44 0 0 1 94 86" fill="none" stroke="#85B7EB" stroke-width="4.5" stroke-linecap="round"/>
+            <circle cx="60" cy="58" r="37" fill="none" stroke="#6B3F1D" stroke-width="1" stroke-dasharray="1.5 4.5" opacity="0.6"/>
+            <g stroke="#412402" stroke-width="0.4" stroke-linejoin="round">
+              <polygon points="82,36 60,58 58,54" fill="#C1652F" opacity="0.85"/><polygon points="38,36 60,58 62,54" fill="#C1652F" opacity="0.85"/>
+              <polygon points="82,80 60,58 58,62" fill="#C1652F" opacity="0.85"/><polygon points="38,80 60,58 62,62" fill="#C1652F" opacity="0.85"/>
+              <polygon points="60,22 57,58 60,58" fill="#8A4A22"/><polygon points="60,22 63,58 60,58" fill="#C1652F"/>
+              <polygon points="60,94 63,58 60,58" fill="#8A4A22"/><polygon points="60,94 57,58 60,58" fill="#C1652F"/>
+              <polygon points="24,58 60,55 60,58" fill="#8A4A22"/><polygon points="24,58 60,61 60,58" fill="#C1652F"/>
+              <polygon points="96,58 60,61 60,58" fill="#8A4A22"/><polygon points="96,58 60,55 60,58" fill="#C1652F"/>
+            </g>
+            <circle cx="60" cy="58" r="6" fill="#F3E9DA" stroke="#412402" stroke-width="2"/><circle cx="60" cy="58" r="1.8" fill="#412402"/>
+            <path d="M22 90 C 30 120 90 120 98 90 C 90 104 72 108 60 108 C 48 108 30 104 22 90 Z" fill="#6B3F1D"/>
+          </svg>
+        </span>
+        <span class="brand-word"><span class="brand-amana">Amana</span><span class="brand-trips">Trips</span></span>
+      </a>
+      <nav class="site-nav" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="voyages.html" aria-current="page">Voyages</a>
+        <a href="inspirations.html">Inspirations</a>
+        <a href="index.html#tarifs">Tarifs</a>
+      </nav>
+      <button class="btn btn-primary btn-sm header-cta" data-pdf>Télécharger en PDF</button>
+      <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="trip-hero">
+      <div class="wrap">
+        <span class="trip-flag" aria-hidden="true">🇹🇷</span>
+        <p class="eyebrow" style="color:#A0ADA4;margin-top:10px">Voyage Premium · Sur mesure</p>
+        <h1>Istanbul, Turquie</h1>
+        <p class="trip-dates">17 → 24 août 2026 · 8 jours / 7 nuits · 2 voyageurs</p>
+        <blockquote class="trip-intro">
+          Entre Orient et Occident, Istanbul t'invite à vivre une expérience où histoire, spiritualité et gastronomie se rencontrent. Ce séjour a été conçu pour te faire découvrir les incontournables tout en profitant des plus beaux points de vue et d'adresses sélectionnées avec soin.
+        </blockquote>
+        <div class="trip-actions">
+          <button class="btn btn-primary" data-pdf>Télécharger en PDF</button>
+          <button class="btn btn-ghost" data-match="Istanbul, Turquie">Je veux un voyage comme celui-ci</button>
+        </div>
+        <dl class="trip-facts">
+          <div class="trip-fact"><dt>Durée</dt><dd>8 j / 7 nuits</dd></div>
+          <div class="trip-fact"><dt>Voyageurs</dt><dd>2 adultes</dd></div>
+          <div class="trip-fact"><dt>Budget estimé</dt><dd>1 200 – 1 600 €</dd></div>
+          <div class="trip-fact"><dt>Hébergement</dt><dd>Hôtel 4⭐ Sultanahmet / Karaköy</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="trip-gallery" aria-label="Aperçu en photos">
+      <figure class="photo-tile"><img loading="lazy" alt="Mosquée Bleue, Istanbul" src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Istanbul_%2834223582516%29_%28cropped%29.jpg/1280px-Istanbul_%2834223582516%29_%28cropped%29.jpg" onerror="this.closest('.photo-tile').remove()"></figure>
+      <figure class="photo-tile"><img loading="lazy" alt="Sainte-Sophie (Hagia Sophia), Istanbul" src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Hagia_Sophia_%28228968325%29.jpeg/1280px-Hagia_Sophia_%28228968325%29.jpeg" onerror="this.closest('.photo-tile').remove()"></figure>
+      <figure class="photo-tile"><img loading="lazy" alt="Mosquée Süleymaniye, Istanbul" src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/S%C3%BCleymaniyeMosqueIstanbul_%28cropped%29.jpg/1280px-S%C3%BCleymaniyeMosqueIstanbul_%28cropped%29.jpg" onerror="this.closest('.photo-tile').remove()"></figure>
+    </section>
+    <p class="photo-credit">Photos : Wikimedia Commons</p>
+
+    <div class="trip-body">
+
+      <section class="trip-section" id="programme">
+        <div class="wrap">
+          <h2 class="trip-h2"><span class="emoji">📅</span> Ton programme, jour par jour</h2>
+          <p class="trip-sub">8 journées entre les deux rives du Bosphore · saute directement au jour qui t'intéresse</p>
+
+          <nav class="day-nav" aria-label="Navigation jours">
+            <div class="day-nav-inner">
+              <a href="#jour-1"><span class="emoji">✈️</span> J1 · Sultanahmet</a>
+              <a href="#jour-2"><span class="emoji">🕌</span> J2 · Trésors</a>
+              <a href="#jour-3"><span class="emoji">👑</span> J3 · Topkapi</a>
+              <a href="#jour-4"><span class="emoji">🚢</span> J4 · Bosphore</a>
+              <a href="#jour-5"><span class="emoji">🛍️</span> J5 · Bazars</a>
+              <a href="#jour-6"><span class="emoji">🌆</span> J6 · Galata</a>
+              <a href="#jour-7"><span class="emoji">🎨</span> J7 · Balat</a>
+              <a href="#jour-8"><span class="emoji">✈️</span> J8 · Départ</a>
+            </div>
+          </nav>
+
+          <div class="timeline">
+
+            <div class="timeline-item" id="jour-1">
+              <p class="timeline-day">Jour 1 — 17 août</p>
+              <h3>Bienvenue à Istanbul ✈️</h3>
+              <p>Arrivée à l'aéroport, transfert à l'hôtel, installation. Première découverte de la <strong>place Sultanahmet</strong> et balade dans les rues historiques.</p>
+              <a class="day-meal" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Hamdi+Restaurant+Istanbul">
+                <span class="icon">🥇</span>
+                <span><span class="sub">Dîner conseillé</span><strong>Hamdi Restaurant</strong>Vue magnifique sur le Bosphore · kebabs, grillades, mezzés.</span>
+              </a>
+              <div class="callout callout-tip">
+                <strong>Conseil de l'agence</strong>
+                Termine ta première soirée face à la Mosquée Bleue illuminée. L'ambiance autour de Sultanahmet le soir est l'un des plus beaux moments pour commencer Istanbul.
+              </div>
+            </div>
+
+            <div class="timeline-item" id="jour-2">
+              <p class="timeline-day">Jour 2 — 18 août</p>
+              <h3>Les trésors d'Istanbul 🕌</h3>
+              <p>Journée dédiée aux monuments les plus emblématiques : <strong>Mosquée Bleue</strong> (six minarets, carreaux d'Iznik bleus, chef-d'œuvre ottoman), <strong>Sainte-Sophie</strong> (coupole immense, plusieurs siècles d'histoire), puis <strong>Citerne Basilique</strong> — l'ancienne citerne souterraine byzantine, ambiance mystérieuse et jeux de lumière.</p>
+              <div class="callout callout-tip">
+                <strong>Conseil de l'agence</strong>
+                Visite la Mosquée Bleue en dehors des heures de grande affluence pour profiter d'une atmosphère plus paisible.
+              </div>
+              <div class="callout callout-photo">
+                <strong>Spot photo</strong>
+                Le jardin entre Sainte-Sophie et la Mosquée Bleue — les deux monuments face à face.
+              </div>
+              <p><strong>Pause</strong> : café turc traditionnel, thé turc et une petite douceur locale.</p>
+            </div>
+
+            <div class="timeline-item" id="jour-3">
+              <p class="timeline-day">Jour 3 — 19 août</p>
+              <h3>L'Empire ottoman 👑</h3>
+              <p>Journée consacrée à l'histoire impériale : <strong>Palais de Topkapi</strong> (salles impériales, collections historiques, vue sur le Bosphore), puis <strong>parc Gülhane</strong> — l'ancien jardin du palais, parfait pour une promenade tranquille.</p>
+              <div class="callout callout-exclusive">
+                <strong>Expérience exclusive</strong>
+                Prends un thé turc dans les jardins de Gülhane — un moment calme loin de l'agitation touristique.
+              </div>
+            </div>
+
+            <div class="timeline-item" id="jour-4">
+              <p class="timeline-day">Jour 4 — 20 août</p>
+              <h3>Le Bosphore 🚢</h3>
+              <p>Une journée entre Europe et Asie. <strong>Croisière sur le Bosphore</strong> — palais ottomans, mosquées historiques, ponts entre les deux continents. Puis le <strong>quartier d'Ortaköy</strong> (mosquée, vue, restaurants et petites boutiques).</p>
+              <div class="callout callout-photo">
+                <strong>Meilleur moment — coucher de soleil</strong>
+                Installe-toi au bord du Bosphore avec un <strong>🥔 Kumpir</strong> (pomme de terre garnie traditionnelle) et profite du coucher du soleil derrière les minarets.
+              </div>
+            </div>
+
+            <div class="timeline-item" id="jour-5">
+              <p class="timeline-day">Jour 5 — 21 août</p>
+              <h3>Shopping &amp; saveurs 🛍️</h3>
+              <p>Journée entre marchés historiques et gastronomie : <strong>Grand Bazar</strong> (artisanat, souvenirs, bijoux, produits traditionnels) et <strong>Marché aux Épices</strong> (épices, thés, miels, loukoums). Dégustation de lokum, baklava et fruits secs.</p>
+              <div class="callout callout-tip">
+                <strong>Conseil de l'agence</strong>
+                Négocie toujours avec le sourire. À Istanbul, le marchandage fait partie de l'expérience culturelle dans certains marchés.
+              </div>
+            </div>
+
+            <div class="timeline-item" id="jour-6">
+              <p class="timeline-day">Jour 6 — 22 août</p>
+              <h3>Istanbul moderne 🌆</h3>
+              <p><strong>Tour de Galata</strong> — vue exceptionnelle sur la Corne d'Or, le Bosphore et les quartiers historiques. Puis balade dans la <strong>rue Istiklal</strong> (avenue piétonne, boutiques, cafés, artistes de rue) et la <strong>place Taksim</strong>.</p>
+              <a class="day-meal" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Mandabatmaz+Istanbul">
+                <span class="icon">☕</span>
+                <span><span class="sub">Adresse coup de cœur</span><strong>Mandabatmaz</strong>Le café turc traditionnel à son meilleur — pause idéale après la balade.</span>
+              </a>
+            </div>
+
+            <div class="timeline-item" id="jour-7">
+              <p class="timeline-day">Jour 7 — 23 août</p>
+              <h3>Quartiers authentiques 🎨</h3>
+              <p>Une journée plus locale. <strong>Mosquée Süleymaniye</strong> — chef-d'œuvre de l'architecte ottoman Sinan, vue superbe sur Istanbul. Puis <strong>Balat</strong> — maisons colorées, ruelles fleuries, petites boutiques.</p>
+              <div class="callout callout-photo">
+                <strong>Spot photo caché</strong>
+                Les ruelles colorées de Balat — chaque angle est une carte postale.
+              </div>
+              <a class="day-meal" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Zubeyir+Ocakbasi+Istanbul">
+                <span class="icon">🥇</span>
+                <span><span class="sub">Dîner conseillé</span><strong>Zübeyir Ocakbaşı</strong>Grillades turques traditionnelles — très apprécié des habitants.</span>
+              </a>
+            </div>
+
+            <div class="timeline-item" id="jour-8">
+              <p class="timeline-day">Jour 8 — 24 août</p>
+              <h3>Départ ✈️</h3>
+              <p>Petit-déjeuner, derniers achats, transfert vers l'aéroport. Fin du séjour.</p>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <section class="trip-section" id="carte">
+        <div class="wrap">
+          <h2 class="trip-h2"><span class="emoji">🗺️</span> La carte de ton voyage</h2>
+          <p class="trip-sub">Tous les lieux du programme, au même endroit</p>
+          <div id="tripMap"></div>
+          <div class="map-legend">
+            <span><span class="legend-dot" style="background:#3D666A"></span> Activités &amp; visites</span>
+            <span><span class="legend-dot" style="background:#758A64"></span> Mosquées</span>
+            <span><span class="legend-dot" style="background:#C1652F"></span> Restaurants halal</span>
+            <span class="zoom-hint" style="color:var(--bleu-dusk)">Clique sur la carte pour zoomer à la molette.</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="trip-section" id="mosquees">
+        <div class="wrap">
+          <h2 class="trip-h2"><span class="emoji">🕌</span> Mosquées incontournables</h2>
+          <p class="trip-sub">Toutes disposent d'espaces pour les ablutions · avis Google Maps</p>
+          <div class="trip-grid-3">
+            <a class="info-card" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Blue+Mosque+Sultanahmet+Istanbul"><h3>Mosquée Bleue</h3><p>Sultan Ahmet Camii — ses six minarets, ses carreaux d'Iznik, l'icône d'Istanbul.</p><span class="gmaps-link">Avis Google Maps ↗</span></a>
+            <a class="info-card" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Hagia+Sophia+Istanbul"><h3>Sainte-Sophie</h3><p>Ayasofya — un monument qui traverse les siècles.</p><span class="gmaps-link">Avis Google Maps ↗</span></a>
+            <a class="info-card" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Suleymaniye+Mosque+Istanbul"><h3>Mosquée Süleymaniye</h3><p>Chef-d'œuvre de Sinan — vue panoramique sur la Corne d'Or.</p><span class="gmaps-link">Avis Google Maps ↗</span></a>
+            <a class="info-card" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Eyup+Sultan+Mosque+Istanbul"><h3>Mosquée Eyüp Sultan</h3><p>Un des lieux les plus sacrés d'Istanbul, quartier agréable à explorer.</p><span class="gmaps-link">Avis Google Maps ↗</span></a>
+            <a class="info-card" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Fatih+Mosque+Istanbul"><h3>Mosquée Fatih</h3><p>Construite après la conquête ottomane de Constantinople.</p><span class="gmaps-link">Avis Google Maps ↗</span></a>
+            <a class="info-card" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Ortakoy+Mosque+Istanbul"><h3>Mosquée d'Ortaköy</h3><p>Au bord du Bosphore — l'une des plus photogéniques.</p><span class="gmaps-link">Avis Google Maps ↗</span></a>
+          </div>
+          <div class="callout callout-tip" style="margin-top:20px">
+            <strong>Süleymaniye — le conseil de l'agence</strong>
+            Vas-y en fin d'après-midi pour profiter d'une magnifique lumière et d'une vue panoramique sur la ville.
+          </div>
+        </div>
+      </section>
+
+      <section class="trip-section" id="restaurants">
+        <div class="wrap">
+          <h2 class="trip-h2"><span class="emoji">🍽️</span> Nos restaurants halal préférés</h2>
+          <p class="trip-sub">Adresses testées · clique pour les avis Google</p>
+          <div class="trip-grid-3">
+            <a class="info-card" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Hamdi+Restaurant+Istanbul"><h3>🥇 Hamdi Restaurant</h3><p class="stars">★★★★★</p><p>Vue sur le Bosphore, kebabs, grillades, mezzés.</p><span class="gmaps-link">Avis Google Maps ↗</span></a>
+            <a class="info-card" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Tarihi+Sultanahmet+Koftecisi+Istanbul"><h3>🥈 Sultanahmet Köftecisi</h3><p>Les meilleures boulettes de viande d'Istanbul.</p><span class="gmaps-link">Avis Google Maps ↗</span></a>
+            <a class="info-card" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Zubeyir+Ocakbasi+Istanbul"><h3>🥉 Zübeyir Ocakbaşı</h3><p>Cuisine traditionnelle, très apprécié des habitants.</p><span class="gmaps-link">Avis Google Maps ↗</span></a>
+            <a class="info-card" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Hafiz+Mustafa+1864+Istanbul"><h3>⭐ Hafız Mustafa 1864</h3><p>Institution des desserts turcs : baklava, künefe, thé turc.</p><span class="gmaps-link">Avis Google Maps ↗</span></a>
+            <a class="info-card" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Karakoy+Gulluoglu+Istanbul"><h3>⭐ Karaköy Güllüoğlu</h3><p>Baklavas traditionnels — aux pistaches ou aux noix.</p><span class="gmaps-link">Avis Google Maps ↗</span></a>
+            <a class="info-card" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Seven+Hills+Restaurant+Istanbul"><h3>⭐ Seven Hills Restaurant</h3><p>Petit-déjeuner Kahvaltı avec vue exceptionnelle sur Sainte-Sophie et la Mosquée Bleue.</p><span class="gmaps-link">Avis Google Maps ↗</span></a>
+          </div>
+
+          <h3 class="trip-h2" style="margin-top:36px;font-size:22px"><span class="emoji">🍴</span> Spécialités halal à goûter</h3>
+          <div class="trip-grid-3" style="margin-top:12px">
+            <div class="info-card"><h3>🥩 Iskender Kebab</h3><p>Viande de döner servie avec pain traditionnel, sauce tomate et yaourt.</p></div>
+            <div class="info-card"><h3>🍢 Adana Kebab</h3><p>Brochette de viande épicée, originaire de la région d'Adana.</p></div>
+            <div class="info-card"><h3>🥙 Döner</h3><p>Une spécialité incontournable — à goûter dans les petites adresses locales.</p></div>
+            <div class="info-card"><h3>🫓 Pide</h3><p>Pain turc garni, ressemblant à une pizza — plusieurs variantes.</p></div>
+            <div class="info-card"><h3>🍳 Menemen</h3><p>Œufs cuisinés avec tomates, poivrons et épices — très populaire au petit-déj.</p></div>
+            <div class="info-card"><h3>🥯 Simit</h3><p>Pain rond au sésame, vendu dans les rues d'Istanbul.</p></div>
+          </div>
+
+          <h3 class="trip-h2" style="margin-top:36px;font-size:22px"><span class="emoji">🍯</span> Desserts &amp; pâtisseries</h3>
+          <div class="trip-grid-3" style="margin-top:12px">
+            <div class="info-card"><h3>🥮 Baklava</h3><p>Pâte fine, pistaches ou noix, sirop sucré.</p></div>
+            <div class="info-card"><h3>🧀 Künefe</h3><p>Dessert chaud à base de fromage et cheveux d'ange — servi tiède.</p></div>
+            <div class="info-card"><h3>🍬 Lokum</h3><p>Le célèbre loukoum turc — mille variantes à goûter.</p></div>
+          </div>
+
+          <h3 class="trip-h2" style="margin-top:36px;font-size:22px"><span class="emoji">🍳</span> Le Kahvaltı — petit-déjeuner turc</h3>
+          <div class="culture-block" style="margin-top:12px">
+            <p>Le petit-déjeuner turc est une <strong>véritable expérience culturelle</strong>. À découvrir : 🧀 fromages turcs · 🥚 œufs · 🫒 olives · 🍅 tomates et concombres · 🍯 miel et confiture · 🥖 pain frais · ☕ thé turc.</p>
+            <p>Une table de <em>kahvaltı</em> représente l'hospitalité turque : on prend le temps de manger et d'échanger. Ne pas courir — c'est le principe.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="trip-section" id="spots">
+        <div class="wrap">
+          <h2 class="trip-h2"><span class="emoji">📸</span> Les plus beaux spots photo</h2>
+          <p class="trip-sub">Nos coups de cœur — vues, ruelles, ponts</p>
+          <div class="spots-list">
+            <div class="spot-item"><strong>Mosquée Bleue</strong> — le soir, illuminée</div>
+            <div class="spot-item"><strong>Tour de Galata</strong> — vue 360° sur la Corne d'Or</div>
+            <div class="spot-item"><strong>Balat</strong> — les ruelles colorées</div>
+            <div class="spot-item"><strong>Ortaköy</strong> — la mosquée au bord du Bosphore</div>
+            <div class="spot-item"><strong>Pont de Galata</strong> — au lever du soleil</div>
+            <div class="spot-item"><strong>Rooftop Seven Hills</strong> — Sainte-Sophie + Mosquée Bleue</div>
+            <div class="spot-item"><strong>Vue depuis Süleymaniye</strong> — fin d'après-midi</div>
+            <div class="spot-item"><strong>Ferry sur le Bosphore</strong> — au coucher du soleil</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="trip-section" id="moments">
+        <div class="wrap">
+          <h2 class="trip-h2"><span class="emoji">🌅</span> Les meilleurs moments de la journée</h2>
+          <div class="trip-grid-2" style="margin-top:12px">
+            <div class="info-card"><h3>🌄 Lever du soleil</h3><p><strong>Pont de Galata</strong> — promenade calme, la ville se réveille.</p></div>
+            <div class="info-card"><h3>🥐 Petit-déjeuner</h3><p><strong>Seven Hills Restaurant</strong> — kahvaltı avec vue sur les monuments historiques.</p></div>
+            <div class="info-card"><h3>🌇 Coucher du soleil</h3><p><strong>Ortaköy</strong> ou <strong>ferry sur le Bosphore</strong> — inoubliable.</p></div>
+            <div class="info-card"><h3>🌙 Soirée</h3><p><strong>Karaköy</strong> ou <strong>Galataport</strong> — quartiers modernes au bord de l'eau.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="trip-section" id="culture">
+        <div class="wrap">
+          <h2 class="trip-h2"><span class="emoji">☪️</span> Aller plus loin — culture &amp; adab</h2>
+          <p class="trip-sub">Comprendre où l'on met les pieds rend le voyage tellement plus riche</p>
+
+          <div class="culture-block">
+            <h3>Histoire de l'islam à Istanbul</h3>
+            <p>Istanbul possède une histoire islamique exceptionnelle. Ancienne capitale de plusieurs civilisations, elle devient la capitale de l'<strong>Empire ottoman</strong> après la conquête de Constantinople en <strong>1453 par Mehmed II</strong>. Pendant plusieurs siècles, Istanbul accueille des savants musulmans, des architectes, des écoles religieuses et des mosquées emblématiques.</p>
+
+            <h3>Islam &amp; culture ottomane</h3>
+            <p>L'islam a profondément marqué Istanbul dans l'<strong>architecture, l'art, la cuisine et l'organisation sociale</strong>. Les mosquées ottomanes n'étaient pas seulement des lieux de prière, mais aussi des <strong>centres de vie sociale</strong> — avec écoles, bibliothèques, fontaines et œuvres caritatives (le concept de <em>külliye</em>).</p>
+
+            <h3>Madhhab en Turquie</h3>
+            <p>La majorité des musulmans turcs suivent le <strong>madhhab hanafite</strong>. Historiquement liée à l'Empire ottoman, cette école juridique a influencé la jurisprudence, l'organisation religieuse et l'enseignement islamique. Aujourd'hui, la Turquie conserve cette tradition tout en ayant une grande diversité culturelle.</p>
+          </div>
+
+          <h3 class="trip-h2" style="margin-top:36px;font-size:22px"><span class="emoji">🤍</span> Adab &amp; comportement</h3>
+          <p class="trip-sub" style="margin-top:0">Istanbul est une ville musulmane, mais aussi très cosmopolite.</p>
+          <div class="adab-grid" style="margin-top:12px">
+            <div class="adab-card">
+              <span class="adab-icon">🕌</span>
+              <h3>Dans les mosquées</h3>
+              <ul>
+                <li>Tenue respectueuse</li>
+                <li>Retirer ses chaussures</li>
+                <li>Respecter les horaires de prière</li>
+                <li>Voix basse</li>
+                <li>Éviter les photos pendant la prière</li>
+              </ul>
+            </div>
+            <div class="adab-card">
+              <span class="adab-icon">🚶</span>
+              <h3>Dans les rues</h3>
+              <ul>
+                <li>Saluer avec respect</li>
+                <li>Patience dans les lieux touristiques</li>
+                <li>Respecter les commerces locaux</li>
+                <li>Prendre le temps d'échanger</li>
+              </ul>
+            </div>
+            <div class="adab-card">
+              <span class="adab-icon">🍽️</span>
+              <h3>Dans les restaurants</h3>
+              <ul>
+                <li>Respecter les habitudes locales</li>
+                <li>Éviter le gaspillage</li>
+                <li>Prendre le temps de découvrir les plats</li>
+              </ul>
+            </div>
+          </div>
+
+          <h3 class="trip-h2" style="margin-top:36px;font-size:22px"><span class="emoji">🗣️</span> Quelques mots utiles</h3>
+          <div class="phrase-grid" style="margin-top:12px">
+            <div class="phrase-card"><p class="phrase-fr">Bonjour</p><p class="phrase-local">Merhaba</p></div>
+            <div class="phrase-card"><p class="phrase-fr">Merci</p><p class="phrase-local">Teşekkür ederim</p></div>
+            <div class="phrase-card"><p class="phrase-fr">S'il te plaît</p><p class="phrase-local">Lütfen</p></div>
+            <div class="phrase-card"><p class="phrase-fr">Combien ?</p><p class="phrase-local">Ne kadar?</p></div>
+            <div class="phrase-card"><p class="phrase-fr">Halal</p><p class="phrase-local">Helal</p></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="trip-section" id="prieres">
+        <div class="wrap">
+          <h2 class="trip-h2"><span class="emoji">🕌</span> Horaires de prière</h2>
+          <p class="trip-sub">Istanbul · 17 → 24 août 2026 (approximatifs)</p>
+          <div class="prayer-scroll">
+            <table class="prayer-table">
+              <thead><tr><th>Date</th><th>Fajr</th><th>Dhuhr</th><th>Asr</th><th>Maghrib</th><th>Isha</th></tr></thead>
+              <tbody>
+                <tr><td>17 août</td><td>04h42</td><td>13h14</td><td>17h05</td><td>20h01</td><td>21h29</td></tr>
+                <tr><td>18 août</td><td>04h43</td><td>13h14</td><td>17h04</td><td>20h00</td><td>21h27</td></tr>
+                <tr><td>19 août</td><td>04h44</td><td>13h13</td><td>17h03</td><td>19h58</td><td>21h26</td></tr>
+                <tr><td>20 août</td><td>04h45</td><td>13h13</td><td>17h02</td><td>19h57</td><td>21h24</td></tr>
+                <tr><td>21 août</td><td>04h46</td><td>13h13</td><td>17h01</td><td>19h55</td><td>21h22</td></tr>
+                <tr><td>22 août</td><td>04h47</td><td>13h12</td><td>17h00</td><td>19h54</td><td>21h21</td></tr>
+                <tr><td>23 août</td><td>04h48</td><td>13h12</td><td>16h59</td><td>19h52</td><td>21h19</td></tr>
+                <tr><td>24 août</td><td>04h49</td><td>13h12</td><td>16h58</td><td>19h51</td><td>21h18</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section class="trip-section" id="vols">
+        <div class="wrap">
+          <h2 class="trip-h2"><span class="emoji">✈️</span> Billets d'avion</h2>
+          <p class="trip-sub">Paris CDG → Istanbul (IST)</p>
+          <div class="trip-grid-2">
+            <div><p><strong>Compagnies recommandées :</strong></p><ul class="pill-list"><li>Turkish Airlines ⭐⭐⭐⭐⭐</li><li>Air France</li><li>Pegasus Airlines</li></ul></div>
+            <div><dl class="trip-facts" style="grid-template-columns:1fr 1fr;margin-top:0"><div class="trip-fact"><dt>Prix moyen A/R</dt><dd>180 – 320 € / pers.</dd></div><div class="trip-fact"><dt>Durée</dt><dd>≈ 3 h 45 (direct)</dd></div></dl></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="trip-section" id="meteo">
+        <div class="wrap">
+          <h2 class="trip-h2"><span class="emoji">🌤️</span> Météo &amp; température</h2>
+          <p class="trip-sub">Août : excellente période pour visiter</p>
+          <div class="trip-grid-2">
+            <div><dl class="trip-facts" style="grid-template-columns:repeat(3,1fr);margin-top:0"><div class="trip-fact"><dt>☀️ Matin</dt><dd>24°C</dd></div><div class="trip-fact"><dt>☀️ Après-midi</dt><dd>31°C</dd></div><div class="trip-fact"><dt>🌙 Soir</dt><dd>26°C</dd></div></dl></div>
+            <div><p><strong>À prévoir :</strong></p><ul class="pill-list"><li>Casquette</li><li>Lunettes de soleil</li><li>Chaussures confortables</li><li>Crème solaire</li><li>Petite bouteille d'eau</li></ul></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="trip-section" id="budget">
+        <div class="wrap">
+          <h2 class="trip-h2"><span class="emoji">💰</span> Budget conseillé sur place</h2>
+          <p class="trip-sub">Ordres de grandeur pour deux personnes</p>
+          <div class="budget-grid">
+            <div class="budget-card"><span class="icon">🍽️</span><div class="label">Repas</div><div class="amount">8 – 25 €</div></div>
+            <div class="budget-card"><span class="icon">🚋</span><div class="label">Métro / Tram</div><div class="amount">0,70 – 1,50 €</div></div>
+            <div class="budget-card"><span class="icon">🚢</span><div class="label">Croisière Bosphore</div><div class="amount">10 – 25 €</div></div>
+            <div class="budget-card"><span class="icon">🎁</span><div class="label">Souvenirs</div><div class="amount">80 – 200 €</div></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="trip-section" id="shopping">
+        <div class="wrap">
+          <h2 class="trip-h2"><span class="emoji">🛍️</span> Où faire du shopping</h2>
+          <div class="trip-grid-3">
+            <div class="info-card"><h3>🕌 Grand Bazar</h3><p>Souvenirs, artisanat, bijoux, objets traditionnels.</p></div>
+            <div class="info-card"><h3>🌶️ Marché aux Épices</h3><p>Thé turc, épices, loukoums, fruits secs.</p></div>
+            <div class="info-card"><h3>🛍️ Nişantaşı</h3><p>Quartier plus moderne : boutiques élégantes, marques, cafés.</p></div>
+            <div class="info-card"><h3>🌆 Istiklal</h3><p>Rue animée : magasins, restaurants, ambiance nocturne.</p></div>
+            <div class="info-card"><h3>⚓ Galataport</h3><p>Quartier moderne au bord de l'eau — promenade, restaurants, coucher de soleil.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="trip-section" id="pratique">
+        <div class="wrap">
+          <div class="trip-grid-2">
+            <div>
+              <h2 class="trip-h2"><span class="emoji">🚇</span> Se déplacer</h2>
+              <p class="trip-sub">L'Istanbulkart, la solution</p>
+              <ul class="pill-list"><li>🚋 Tramway</li><li>🚇 Métro</li><li>🚌 Bus</li><li>🚢 Ferry</li></ul>
+              <div class="callout callout-tip" style="margin-top:14px">
+                <strong>Istanbulkart</strong>
+                Carte rechargeable utilisable pour tous les transports. Très pratique et économique — prends-la dès l'arrivée.
+              </div>
+            </div>
+            <div>
+              <h2 class="trip-h2"><span class="emoji">🚕</span> Taxi</h2>
+              <p class="trip-sub">À utiliser avec prudence</p>
+              <ul>
+                <li>✔ Utiliser des applications officielles</li>
+                <li>✔ Vérifier que le compteur fonctionne</li>
+                <li>✔ Éviter les taxis qui proposent un prix fixe trop élevé</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="trip-section" id="apps">
+        <div class="wrap">
+          <h2 class="trip-h2"><span class="emoji">📱</span> Applications utiles</h2>
+          <ul class="pill-list"><li>📱 BiTaksi</li><li>📱 Google Maps</li><li>📱 Moovit</li><li>📱 Google Traduction</li><li>🕌 Muslim Pro</li></ul>
+        </div>
+      </section>
+
+      <section class="trip-section" id="arnaques">
+        <div class="wrap">
+          <h2 class="trip-h2"><span class="emoji">🚨</span> Arnaques à éviter</h2>
+          <p class="trip-sub">Les classiques, à connaître pour ne pas se faire avoir</p>
+          <ul class="scam-list">
+            <li><strong>Taxis qui refusent le compteur</strong> — insiste ou change de taxi.</li>
+            <li><strong>Rabatteurs devant certains restaurants</strong> — mauvais signe, passe ton chemin.</li>
+            <li><strong>Excursions non officielles</strong> proposées dans la rue.</li>
+            <li><strong>Faux guides</strong> autour des monuments — un « non merci » ferme.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="trip-section" id="infos">
+        <div class="wrap">
+          <h2 class="trip-h2"><span class="emoji">⚠️</span> Bon à savoir avant de partir</h2>
+          <ul class="check-list">
+            <li>Vérifier les conditions d'entrée avant le départ</li>
+            <li>Les cartes bancaires sont largement acceptées</li>
+            <li>Tenue respectueuse dans les mosquées</li>
+            <li>Retirer ses chaussures avant d'entrer dans les lieux de prière</li>
+            <li>Prévoir un foulard pour certaines visites</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="trip-section" id="valise">
+        <div class="wrap">
+          <h2 class="trip-h2"><span class="emoji">🎒</span> La valise idéale</h2>
+          <ul class="check-list">
+            <li>Passeport ou carte d'identité</li><li>Batterie externe</li><li>Casquette &amp; crème solaire</li>
+            <li>Chaussures confortables</li><li>Foulard pour les mosquées</li><li>Maillot de bain</li>
+            <li>Petit sac à dos</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="trip-section" id="agence">
+        <div class="wrap">
+          <h2 class="trip-h2"><span class="emoji">💎</span> Un dernier mot</h2>
+          <div class="callout callout-exclusive">
+            <strong>Le conseil exclusif d'Amana</strong>
+            « Istanbul ne se découvre pas seulement à travers ses monuments célèbres. Prends le temps de te perdre dans les ruelles de Balat, de boire un thé avec les habitants, d'observer la vie autour des mosquées et de goûter les spécialités locales. C'est dans ces moments simples que la ville révèle toute son âme. »
+          </div>
+          <div class="agence-word">
+            <p>Istanbul est une ville unique où se rencontrent <strong>🌍 Orient et Occident</strong>, <strong>🏛️ histoire et modernité</strong>, <strong>🕌 spiritualité et culture</strong>.</p>
+            <p>Nous espérons que ce séjour te permettra de découvrir une ville riche en émotions, en saveurs et en rencontres.</p>
+            <p>Profite de chaque instant et crée des souvenirs inoubliables.</p>
+            <p class="signature">Bon séjour 🇹🇷✨ — L'équipe Amana Trips</p>
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+    <div class="wrap">
+      <a class="carnet-teaser" href="carnet.html?voyage=istanbul">
+        <span class="teaser-icon" aria-hidden="true">📖</span>
+        <div>
+          <h3>Ton carnet de souvenirs</h3>
+          <p>Note tes meilleurs moments à ton retour — six questions, sauvegardé sur ton navigateur.</p>
+        </div>
+        <span class="arrow">Ouvrir →</span>
+      </a>
+    </div>
+
+    <section class="trip-cta">
+      <div class="wrap">
+        <div class="confirm-seal" data-seal-big aria-hidden="true" style="width:88px;height:88px;margin:0 auto 18px;color:var(--or-muet)"></div>
+        <h2>Envie de ce voyage, ou d'un sur mesure ?</h2>
+        <p>On adapte tout à ton groupe, tes dates et ton budget. Réponse dans l'heure, proposition complète sous 24&nbsp;h.</p>
+        <button class="btn btn-primary" data-match="Istanbul, Turquie">Demander ce voyage</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="brand-word footer-word"><span class="brand-amana">Amana</span><span class="brand-trips">Trips</span></span>
+          <p>Le voyage qu'on te confie, en toute confiance.<br>Réponse dans l'heure · proposition sous 24&nbsp;h.</p>
+          <div class="footer-social">
+            <a href="https://instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"/></svg></a>
+            <a href="https://tiktok.com/" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M16.5 3c.3 2.1 1.5 3.5 3.5 3.7v2.4c-1.3.1-2.5-.3-3.6-1v5.9c0 3.2-2.4 5.5-5.4 5.5C8 21.4 6 19.3 6 16.6c0-2.8 2.3-4.9 5.2-4.6v2.5c-.4-.1-.9-.2-1.3-.1-1.2.2-2 1.1-1.9 2.4.1 1.2 1.1 2 2.3 1.9 1.3-.1 2.1-1.1 2.1-2.5V3h2.1Z"/></svg></a>
+            <a href="mailto:mebroukhafsaa@gmail.com,info@mohamedmokhtari.com" aria-label="Email"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
+          </div>
+        </div>
+        <nav class="footer-links" aria-label="Pied de page">
+          <p class="footer-col-title">Explorer</p>
+          <a href="voyages.html">Voyages</a><a href="inspirations.html">Inspirations</a><a href="index.html#tarifs">Tarifs</a>
+        </nav>
+        <nav class="footer-links" aria-label="Commencer">
+          <p class="footer-col-title">Commencer</p>
+          <a href="#" data-open="parcours3">Demander un voyage</a><a href="mailto:mebroukhafsaa@gmail.com,info@mohamedmokhtari.com">Nous écrire</a>
+        </nav>
+      </div>
+      <div class="footer-bottom"><p>© <span id="year"></span> Amana Trips — Tous droits réservés.</p><a href="mentions-legales.html">Mentions légales</a></div>
+    </div>
+  </footer>
+
+  <div class="modal-overlay" id="parcours3" role="dialog" aria-modal="true" aria-labelledby="p3Title" hidden>
+    <div class="modal-card ticket">
+      <span class="ticket-perf" aria-hidden="true"></span>
+      <button class="modal-close" data-close aria-label="Fermer">✕</button>
+      <div class="modal-body">
+        <p class="ticket-ref">DEMANDE — SUR-MESURE</p>
+        <h2 id="p3Title" class="modal-title">Raconte-nous ton voyage</h2>
+        <p class="modal-lead">On te répond dans l'heure, avec ta proposition complète sous 24&nbsp;h.</p>
+        <form id="surMesureForm" class="form-grid" novalidate>
+          <label class="field"><span>Prénom</span><input type="text" name="nom" required autocomplete="given-name" /></label>
+          <label class="field"><span>Email</span><input type="email" name="email" required autocomplete="email" /></label>
+          <label class="field"><span>Nombre de personnes</span><input type="number" name="personnes" min="1" placeholder="Ex : 4" /></label>
+          <label class="field"><span>Destination</span><input type="text" name="destination" placeholder="Ou « je ne sais pas encore »" /></label>
+          <label class="field"><span>Budget approximatif</span><input type="text" name="budget" placeholder="Ex : 800 € / personne" /></label>
+          <label class="field"><span>Type d'hébergement</span><select name="hebergement"><option value="">Choisir…</option><option>Hôtel</option><option>Location</option><option>Peu importe</option></select></label>
+          <label class="field field-full"><span>Formule souhaitée</span><select name="offre"><option value="">Je ne sais pas encore</option><option>Essentiel — 49 €</option><option>Sur-Mesure — 99 €</option></select></label>
+          <label class="field field-full"><span>Tes envies &amp; contraintes</span><textarea name="message" rows="4" placeholder="Rythme enfant, accessibilité, occasion spéciale, ambiance recherchée…"></textarea></label>
+          <button type="submit" class="btn btn-primary btn-block">Envoyer ma demande</button>
+        </form>
+      </div>
+    </div>
+  </div>
+  <div class="confirm-overlay" id="confirmOverlay" role="dialog" aria-modal="true" aria-labelledby="confirmTitle" hidden>
+    <div class="confirm-inner">
+      <div class="confirm-seal" data-seal-big aria-hidden="true"></div>
+      <h2 id="confirmTitle" class="confirm-title">Ta demande est scellée.</h2>
+      <p class="confirm-text" id="confirmText">Tu reçois ta proposition sous 24&nbsp;h. On t'a envoyé une confirmation par email.</p>
+      <button class="btn btn-outline" data-close>Fermer</button>
+    </div>
+  </div>
+
+  <script>
+    window.AMANA_TRIP = {
+      center: [41.02, 28.98], zoom: 12,
+      places: [
+        { name: "Place Sultanahmet & Hippodrome", cat: "activite", day: 1, coords: [41.0056, 28.9752] },
+        { name: "Sainte-Sophie", cat: "activite", day: 2, coords: [41.0086, 28.9802] },
+        { name: "Citerne Basilique", cat: "activite", day: 2, coords: [41.0084, 28.9779] },
+        { name: "Palais de Topkapi", cat: "activite", day: 3, coords: [41.0115, 28.9834] },
+        { name: "Parc Gülhane", cat: "activite", day: 3, coords: [41.0134, 28.9812] },
+        { name: "Croisière sur le Bosphore", cat: "activite", day: 4, coords: [41.0175, 28.9740] },
+        { name: "Ortaköy", cat: "activite", day: 4, coords: [41.0473, 29.0269] },
+        { name: "Grand Bazar", cat: "activite", day: 5, coords: [41.0106, 28.9680] },
+        { name: "Marché aux Épices", cat: "activite", day: 5, coords: [41.0165, 28.9705] },
+        { name: "Tour de Galata", cat: "activite", day: 6, coords: [41.0256, 28.9744] },
+        { name: "Rue Istiklal & Taksim", cat: "activite", day: 6, coords: [41.0370, 28.9857] },
+        { name: "Quartier de Balat", cat: "activite", day: 7, coords: [41.0294, 28.9490] },
+        { name: "Mosquée Bleue", cat: "mosquee", coords: [41.0054, 28.9768] },
+        { name: "Mosquée Süleymaniye", cat: "mosquee", coords: [41.0165, 28.9639] },
+        { name: "Mosquée d'Ortaköy", cat: "mosquee", coords: [41.0473, 29.0269] },
+        { name: "Mosquée Eyüp Sultan", cat: "mosquee", coords: [41.0479, 28.9337] },
+        { name: "Mosquée Fatih", cat: "mosquee", coords: [41.0192, 28.9497] },
+        { name: "Hamdi Restaurant", cat: "restaurant", coords: [41.0169, 28.9705] },
+        { name: "Sultanahmet Köftecisi", cat: "restaurant", coords: [41.0080, 28.9766] },
+        { name: "Hafız Mustafa 1864", cat: "restaurant", coords: [41.0106, 28.9770] },
+        { name: "Zübeyir Ocakbaşı", cat: "restaurant", coords: [41.0360, 28.9800] },
+        { name: "Karaköy Güllüoğlu", cat: "restaurant", coords: [41.0252, 28.9789] },
+        { name: "Seven Hills Restaurant", cat: "restaurant", coords: [41.0074, 28.9769] }
+      ]
+    };
+  </script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="script.js"></script>
+  <script src="voyages.js"></script>
+</body>
+</html>

@@ -1,0 +1,671 @@
+<!-- AMANA TRIPS — Dossier de voyage PREMIUM : Pékin (Chine) -->
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Voyage personnalisé premium à Pékin — 10 au 17 août 2026. Programme jour par jour, mosquées, restaurants halal, spots photo, culture Hui et carte interactive." />
+  <meta name="theme-color" content="#234045" />
+  <title>Voyage Pékin — Amana Trips</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-R1YTBPE7ZH"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-R1YTBPE7ZH');
+  </script>
+</head>
+<body>
+
+  <svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs>
+    <g id="amana-seal-mark">
+      <circle cx="60" cy="60" r="57" fill="none" stroke="currentColor" stroke-width="2"/>
+      <circle cx="60" cy="60" r="49" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="2 4"/>
+      <path id="amana-seal-arc-top" d="M 18 60 A 42 42 0 0 1 102 60" fill="none"/>
+      <path id="amana-seal-arc-bot" d="M 102 60 A 42 42 0 0 1 18 60" fill="none"/>
+      <text font-family="'IBM Plex Mono', monospace" font-size="8.5" letter-spacing="3" fill="currentColor"><textPath href="#amana-seal-arc-top" startOffset="50%" text-anchor="middle">AMANA · TRIPS</textPath></text>
+      <text font-family="'IBM Plex Mono', monospace" font-size="7" letter-spacing="3" fill="currentColor"><textPath href="#amana-seal-arc-bot" startOffset="50%" text-anchor="middle">أمانة · CONFIANCE</textPath></text>
+      <g stroke="currentColor" stroke-width="1.4" fill="currentColor">
+        <polygon points="60,26 65,60 60,58 55,60"/><polygon points="60,94 55,60 60,62 65,60" opacity="0.75"/>
+        <polygon points="26,60 60,55 58,60 60,65" opacity="0.6"/><polygon points="94,60 60,65 62,60 60,55" opacity="0.6"/>
+        <polygon points="38,38 60,60 56,58 58,56" opacity="0.5"/><polygon points="82,82 60,60 64,62 62,64" opacity="0.5"/>
+        <polygon points="82,38 60,60 62,56 64,58" opacity="0.5"/><polygon points="38,82 60,60 58,64 56,62" opacity="0.5"/>
+      </g>
+      <circle cx="60" cy="60" r="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="60" cy="60" r="1.6" fill="currentColor"/>
+    </g>
+  </defs></svg>
+
+  <header class="site-header scrolled" id="siteHeader">
+    <div class="wrap header-inner">
+      <a href="index.html" class="brand" aria-label="Amana Trips — accueil">
+        <span class="brand-mark" aria-hidden="true">
+          <svg class="logo-mark" viewBox="0 0 120 124" width="42" height="43">
+            <path d="M60 14 A44 44 0 0 0 26 86" fill="none" stroke="#C1652F" stroke-width="4.5" stroke-linecap="round"/>
+            <path d="M60 14 A44 44 0 0 1 94 86" fill="none" stroke="#85B7EB" stroke-width="4.5" stroke-linecap="round"/>
+            <circle cx="60" cy="58" r="37" fill="none" stroke="#6B3F1D" stroke-width="1" stroke-dasharray="1.5 4.5" opacity="0.6"/>
+            <g stroke="#412402" stroke-width="0.4" stroke-linejoin="round">
+              <polygon points="82,36 60,58 58,54" fill="#C1652F" opacity="0.85"/><polygon points="38,36 60,58 62,54" fill="#C1652F" opacity="0.85"/>
+              <polygon points="82,80 60,58 58,62" fill="#C1652F" opacity="0.85"/><polygon points="38,80 60,58 62,62" fill="#C1652F" opacity="0.85"/>
+              <polygon points="60,22 57,58 60,58" fill="#8A4A22"/><polygon points="60,22 63,58 60,58" fill="#C1652F"/>
+              <polygon points="60,94 63,58 60,58" fill="#8A4A22"/><polygon points="60,94 57,58 60,58" fill="#C1652F"/>
+              <polygon points="24,58 60,55 60,58" fill="#8A4A22"/><polygon points="24,58 60,61 60,58" fill="#C1652F"/>
+              <polygon points="96,58 60,61 60,58" fill="#8A4A22"/><polygon points="96,58 60,55 60,58" fill="#C1652F"/>
+            </g>
+            <circle cx="60" cy="58" r="6" fill="#F3E9DA" stroke="#412402" stroke-width="2"/><circle cx="60" cy="58" r="1.8" fill="#412402"/>
+            <path d="M22 90 C 30 120 90 120 98 90 C 90 104 72 108 60 108 C 48 108 30 104 22 90 Z" fill="#6B3F1D"/>
+          </svg>
+        </span>
+        <span class="brand-word"><span class="brand-amana">Amana</span><span class="brand-trips">Trips</span></span>
+      </a>
+      <nav class="site-nav" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="voyages.html" aria-current="page">Voyages</a>
+        <a href="inspirations.html">Inspirations</a>
+        <a href="index.html#tarifs">Tarifs</a>
+      </nav>
+      <button class="btn btn-primary btn-sm header-cta" data-pdf>Télécharger en PDF</button>
+      <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="trip-hero">
+      <div class="wrap">
+        <span class="trip-flag" aria-hidden="true">🇨🇳</span>
+        <p class="eyebrow" style="color:#A0ADA4;margin-top:10px">Voyage Premium · Sur mesure</p>
+        <h1>Pékin, Chine</h1>
+        <p class="trip-dates">10 → 17 août 2026 · 8 jours / 7 nuits · 2 voyageurs</p>
+        <blockquote class="trip-intro">
+          Découvre Pékin entre histoire impériale, spiritualité et modernité. Ce séjour a été conçu pour te faire vivre les incontournables tout en découvrant des lieux moins connus — pour repartir avec des souvenirs uniques.
+        </blockquote>
+        <div class="trip-actions">
+          <button class="btn btn-primary" data-pdf>Télécharger en PDF</button>
+          <button class="btn btn-ghost" data-match="Pékin, Chine">Je veux un voyage comme celui-ci</button>
+        </div>
+        <dl class="trip-facts">
+          <div class="trip-fact"><dt>Durée</dt><dd>8 j / 7 nuits</dd></div>
+          <div class="trip-fact"><dt>Voyageurs</dt><dd>2 adultes</dd></div>
+          <div class="trip-fact"><dt>Budget estimé</dt><dd>1 800 – 2 200 €</dd></div>
+          <div class="trip-fact"><dt>Hébergement</dt><dd>Hôtel 4⭐ Dongcheng / Wangfujing</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="trip-gallery" aria-label="Aperçu en photos">
+      <figure class="photo-tile"><img loading="lazy" alt="Cité Interdite vue de la colline de Charbon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/The_Forbidden_City_-_View_from_Coal_Hill.jpg/1280px-The_Forbidden_City_-_View_from_Coal_Hill.jpg" onerror="this.closest('.photo-tile').remove()"></figure>
+      <figure class="photo-tile"><img loading="lazy" alt="Grande Muraille de Chine à Jinshanling" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/The_Great_Wall_of_China_at_Jinshanling-edit.jpg/1280px-The_Great_Wall_of_China_at_Jinshanling-edit.jpg" onerror="this.closest('.photo-tile').remove()"></figure>
+      <figure class="photo-tile"><img loading="lazy" alt="Temple du Ciel, Pékin" src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Temple_of_Heaven_20160323_01.jpg/1280px-Temple_of_Heaven_20160323_01.jpg" onerror="this.closest('.photo-tile').remove()"></figure>
+    </section>
+    <p class="photo-credit">Photos : Wikimedia Commons</p>
+
+    <div class="trip-body">
+
+      <!-- PROGRAMME (avec nav sticky) -->
+      <section class="trip-section" id="programme">
+        <div class="wrap">
+          <h2 class="trip-h2"><span class="emoji">📅</span> Ton programme, jour par jour</h2>
+          <p class="trip-sub">8 journées pensées pour un bon rythme · saute directement au jour qui t'intéresse</p>
+
+          <nav class="day-nav" aria-label="Navigation jours">
+            <div class="day-nav-inner">
+              <a href="#jour-1"><span class="emoji">✈️</span> J1 · Arrivée</a>
+              <a href="#jour-2"><span class="emoji">🏯</span> J2 · Cité Interdite</a>
+              <a href="#jour-3"><span class="emoji">🧱</span> J3 · Grande Muraille</a>
+              <a href="#jour-4"><span class="emoji">🕌</span> J4 · Niujie</a>
+              <a href="#jour-5"><span class="emoji">🏞️</span> J5 · Palais d'Été</a>
+              <a href="#jour-6"><span class="emoji">🛺</span> J6 · Hutongs</a>
+              <a href="#jour-7"><span class="emoji">🐼</span> J7 · Pandas</a>
+              <a href="#jour-8"><span class="emoji">✈️</span> J8 · Départ</a>
+            </div>
+          </nav>
+
+          <div class="timeline">
+
+            <div class="timeline-item" id="jour-1">
+              <p class="timeline-day">Jour 1 — 10 août</p>
+              <h3>Bienvenue à Pékin ✈️</h3>
+              <p>Arrivée à l'aéroport, transfert vers ton hôtel et temps de repos. En soirée, première immersion dans <strong>Wangfujing</strong> — l'une des rues les plus animées de la ville, entre boutiques, lumières et ambiance nocturne.</p>
+              <a class="day-meal" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Donglaishun+Restaurant+Beijing">
+                <span class="icon">🥇</span>
+                <span><span class="sub">Dîner halal conseillé</span><strong>Dong Lai Shun</strong>Fondue chinoise halal traditionnelle, cuisine pékinoise authentique.</span>
+              </a>
+              <div class="callout callout-tip">
+                <strong>Conseil de l'agence</strong>
+                Résiste à l'envie de tout faire dès le premier soir. Après un long trajet, profite simplement d'une balade tranquille pour t'imprégner de l'ambiance et récupérer.
+              </div>
+            </div>
+
+            <div class="timeline-item" id="jour-2">
+              <p class="timeline-day">Jour 2 — 11 août</p>
+              <h3>Le cœur impérial 🏯</h3>
+              <p>Une journée au cœur de l'histoire chinoise : <strong>place Tian'anmen</strong>, <strong>Cité Interdite</strong> (les grandes cours impériales, les pavillons historiques, l'architecture Ming/Qing), puis montée au <strong>parc Jingshan</strong> pour la vue panoramique sur les toits dorés du palais.</p>
+              <div class="callout callout-photo">
+                <strong>Spot photo</strong>
+                Sommet du parc Jingshan en fin de journée — la lumière rasante sur les toits de la Cité Interdite.
+              </div>
+              <p><strong>Pause thé</strong> dans une maison traditionnelle · à goûter : thé au jasmin, thé vert chinois, thé noir chinois.</p>
+              <p><strong>Goûter</strong> : mooncake, tanghulu (fruits caramélisés), desserts au sésame noir ou haricot rouge.</p>
+            </div>
+
+            <div class="timeline-item" id="jour-3">
+              <p class="timeline-day">Jour 3 — 12 août</p>
+              <h3>La Grande Muraille 🧱</h3>
+              <p>Départ tôt pour <strong>Mutianyu</strong> : téléphérique, balade sur la muraille, déjeuner sur place, retour à Pékin en fin d'après-midi.</p>
+              <div class="callout callout-exclusive">
+                <strong>Expérience exclusive de l'agence</strong>
+                Pars dès l'ouverture : muraille plus calme, température plus agréable, lumière parfaite pour les photos. Le contraste avec les créneaux de milieu de journée est énorme.
+              </div>
+              <div class="callout callout-photo">
+                <strong>Spot photo</strong>
+                Le matin, avec la vue sur les montagnes environnantes encore embrumées.
+              </div>
+            </div>
+
+            <div class="timeline-item" id="jour-4">
+              <p class="timeline-day">Jour 4 — 13 août</p>
+              <h3>Spiritualité &amp; traditions 🌿</h3>
+              <p>Matinée au <strong>Temple du Ciel</strong> — architecture circulaire symbolisant le ciel, jardins traditionnels, et les habitants qui pratiquent le tai-chi à l'aube. Ancien lieu où les empereurs Ming et Qing venaient prier pour de bonnes récoltes.</p>
+              <div class="callout callout-photo">
+                <strong>Spot photo</strong>
+                Le Hall of Prayer for Good Harvests — ses couleurs bleues et son architecture unique.
+              </div>
+              <p>Après-midi dans le quartier musulman historique de <strong>Niujie</strong> : la mosquée (l'un des plus anciens lieux de culte musulmans de Chine), les commerces halal alentour, la vie quotidienne de la communauté Hui. Puis passage au <strong>marché Hongqiao</strong> (perles, souvenirs, artisanat).</p>
+              <div class="callout callout-tip">
+                <strong>Conseil de l'agence</strong>
+                Au marché, prends le temps de discuter avec les vendeurs — c'est là que l'ambiance d'un marché chinois traditionnel prend tout son sens.
+              </div>
+              <a class="day-meal" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Hong+Bin+Lou+Restaurant+Beijing">
+                <span class="icon">🥇</span>
+                <span><span class="sub">Dîner dans le quartier musulman</span><strong>Hong Bin Lou</strong>Cuisine chinoise halal traditionnelle · alternatives : Niujie Halal ou Jin Shun Halal.</span>
+              </a>
+            </div>
+
+            <div class="timeline-item" id="jour-5">
+              <p class="timeline-day">Jour 5 — 14 août</p>
+              <h3>Palais d'Été 🏞️</h3>
+              <p>Ancienne résidence estivale des empereurs : jardins impériaux, pavillons traditionnels, <strong>lac Kunming</strong>, colline de la Longévité. Une balade en bateau sur le lac si la météo le permet.</p>
+              <div class="callout callout-tip">
+                <strong>Pause café</strong>
+                Un café avec vue sur le lac, loin de l'agitation — le meilleur moment de la journée pour souffler.
+              </div>
+              <div class="callout callout-photo">
+                <strong>Spot photo</strong>
+                Le bateau traditionnel sur le lac avec les bâtiments impériaux en arrière-plan.
+              </div>
+              <a class="day-meal" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Hong+Bin+Lou+Restaurant+Beijing">
+                <span class="icon">🥇</span>
+                <span><span class="sub">Dîner conseillé</span><strong>Hong Bin Lou</strong>Une adresse historique pour découvrir la cuisine pékinoise halal.</span>
+              </a>
+            </div>
+
+            <div class="timeline-item" id="jour-6">
+              <p class="timeline-day">Jour 6 — 15 août</p>
+              <h3>Les Hutongs 🛺</h3>
+              <p>Une journée pour découvrir le <strong>Pékin authentique</strong> — les anciennes ruelles où vivent encore de nombreuses familles. Programme : balade à pied, tour en pousse-pousse, rencontres avec des artisans, dégustation de thé.</p>
+              <div class="callout callout-exclusive">
+                <strong>Adresse secrète de l'agence</strong>
+                <strong style="font-weight:700">Wudaoying Hutong</strong> — plus calme que Nanluoguxiang. Petits cafés, galeries d'art, boutiques locales, ambiance à la fois traditionnelle et moderne. Idéal pour les photos et un Pékin moins touristique.
+              </div>
+            </div>
+
+            <div class="timeline-item" id="jour-7">
+              <p class="timeline-day">Jour 7 — 16 août</p>
+              <h3>Dernière journée 🐼</h3>
+              <p>Une journée plus légère avant le départ. Matinée au <strong>zoo de Pékin</strong> pour rencontrer les pandas — l'animal symbole de la Chine.</p>
+              <div class="callout callout-tip">
+                <strong>Conseil de l'agence</strong>
+                Arrive le matin : plus de chances d'observer les pandas quand ils sont actifs.
+              </div>
+              <p>L'après-midi, shopping et derniers souvenirs. Trois zones au choix :</p>
+              <ul class="pill-list" style="margin-top:8px">
+                <li><strong>Wangfujing</strong> — souvenirs, grandes marques, ambiance nocturne</li>
+                <li><strong>Sanlitun</strong> — quartier moderne, boutiques, cafés</li>
+                <li><strong>Silk Market</strong> — vêtements, souvenirs, artisanat</li>
+              </ul>
+              <div class="callout callout-tip">
+                <strong>Négociation</strong>
+                Elle est fréquente dans certains marchés. Fais-le toujours avec le sourire et dans le respect.
+              </div>
+            </div>
+
+            <div class="timeline-item" id="jour-8">
+              <p class="timeline-day">Jour 8 — 17 août</p>
+              <h3>Départ ✈️</h3>
+              <p>Petit-déjeuner à l'hôtel, derniers moments à Pékin, transfert vers l'aéroport et départ depuis Pékin-Capitale (PEK). Fin du séjour.</p>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- CARTE -->
+      <section class="trip-section" id="carte">
+        <div class="wrap">
+          <h2 class="trip-h2"><span class="emoji">🗺️</span> La carte de ton voyage</h2>
+          <p class="trip-sub">Tous les lieux du programme, au même endroit</p>
+          <div id="tripMap"></div>
+          <div class="map-legend">
+            <span><span class="legend-dot" style="background:#3D666A"></span> Activités &amp; visites</span>
+            <span><span class="legend-dot" style="background:#758A64"></span> Mosquées</span>
+            <span><span class="legend-dot" style="background:#C1652F"></span> Restaurants halal</span>
+            <span class="zoom-hint" style="color:var(--bleu-dusk)">Clique sur la carte pour zoomer à la molette.</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- MOSQUÉES -->
+      <section class="trip-section" id="mosquees">
+        <div class="wrap">
+          <h2 class="trip-h2"><span class="emoji">🕌</span> Mosquées à découvrir</h2>
+          <p class="trip-sub">Repérées, situées sur la carte · avis Google Maps</p>
+          <div class="trip-grid-3">
+            <a class="info-card" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Niujie+Mosque+Beijing"><h3>Mosquée de Niujie</h3><p>La plus célèbre de Pékin — à visiter pour comprendre l'histoire de l'islam chinois.</p><span class="gmaps-link">Avis Google Maps ↗</span></a>
+            <a class="info-card" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Madian+Mosque+Beijing"><h3>Mosquée de Madian</h3><p>Une autre mosquée importante de la communauté musulmane locale.</p><span class="gmaps-link">Avis Google Maps ↗</span></a>
+            <a class="info-card" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Dongsi+Mosque+Beijing"><h3>Mosquée Dongsi</h3><p>Située dans un quartier historique de Pékin.</p><span class="gmaps-link">Avis Google Maps ↗</span></a>
+          </div>
+        </div>
+      </section>
+
+      <!-- RESTAURANTS + spécialités -->
+      <section class="trip-section" id="restaurants">
+        <div class="wrap">
+          <h2 class="trip-h2"><span class="emoji">🍽️</span> Nos restaurants halal préférés</h2>
+          <p class="trip-sub">Adresses testées · clique pour les avis Google</p>
+          <div class="trip-grid-2">
+            <a class="info-card" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Donglaishun+Restaurant+Beijing"><h3>🥇 Dong Lai Shun</h3><p class="stars">★★★★★</p><p>Fondue chinoise halal traditionnelle — adresse historique appréciée pour découvrir la cuisine pékinoise.</p><span class="gmaps-link">Avis Google Maps ↗</span></a>
+            <a class="info-card" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Hong+Bin+Lou+Restaurant+Beijing"><h3>🥈 Hong Bin Lou</h3><p>Cuisine chinoise halal — à goûter : nouilles, raviolis, plats d'agneau.</p><span class="gmaps-link">Avis Google Maps ↗</span></a>
+            <a class="info-card" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Niujie+Halal+Restaurant+Beijing"><h3>🥉 Niujie Halal Restaurant</h3><p>Une bonne adresse pour découvrir la cuisine musulmane chinoise, près de la mosquée de Niujie.</p><span class="gmaps-link">Avis Google Maps ↗</span></a>
+            <a class="info-card" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Jin+Shun+Halal+Restaurant+Beijing"><h3>⭐ Jin Shun Halal</h3><p>Nouilles maison et viande halal, excellent rapport qualité/prix.</p><span class="gmaps-link">Avis Google Maps ↗</span></a>
+          </div>
+
+          <h3 class="trip-h2" style="margin-top:36px;font-size:22px"><span class="emoji">🍜</span> Spécialités halal à goûter</h3>
+          <ul class="pill-list">
+            <li>🥟 Raviolis chinois halal</li>
+            <li>🍜 Nouilles au bœuf</li>
+            <li>🍢 Brochettes d'agneau épicées</li>
+            <li>🍲 Fondue chinoise halal</li>
+            <li>🥟 Baozi</li>
+            <li>🍚 Riz parfumé aux influences musulmanes</li>
+          </ul>
+
+          <h3 class="trip-h2" style="margin-top:36px;font-size:22px"><span class="emoji">🍳</span> Petits-déjeuners &amp; goûters</h3>
+          <div class="trip-grid-3" style="margin-top:12px">
+            <div class="info-card"><h3>🥟 Baozi halal</h3><p>Petites brioches vapeur garnies de viande halal ou légumes. À essayer avec un thé chinois, une soupe légère ou du lait de soja.</p></div>
+            <div class="info-card"><h3>🥞 Jianbing</h3><p>Crêpe chinoise très populaire au petit-déjeuner. Version halal possible dans les quartiers musulmans.</p></div>
+            <div class="info-card"><h3>🍜 Nouilles au bœuf halal</h3><p>Très appréciées par la communauté Hui — un excellent choix pour commencer une journée de visite.</p></div>
+            <div class="info-card"><h3>🥮 Mooncake</h3><p>Gâteau traditionnel chinois, à découvrir dans les pâtisseries locales.</p></div>
+            <div class="info-card"><h3>🍡 Tanghulu</h3><p>Fruits caramélisés sur bâtonnet — le petit plaisir de rue à ne pas manquer.</p></div>
+            <div class="info-card"><h3>🍵 Desserts au thé vert</h3><p>À base de thé matcha, sésame noir ou haricot rouge — plus proches d'une pause salon de thé.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SPOTS PHOTO -->
+      <section class="trip-section" id="spots">
+        <div class="wrap">
+          <h2 class="trip-h2"><span class="emoji">📸</span> Les plus beaux spots photo</h2>
+          <p class="trip-sub">Nos coups de cœur, avec l'heure idéale quand c'est possible</p>
+          <div class="spots-list">
+            <div class="spot-item"><strong>Grande Muraille de Mutianyu</strong> — le matin, brume sur les montagnes</div>
+            <div class="spot-item"><strong>Cité Interdite</strong> — tôt le matin, avant l'affluence</div>
+            <div class="spot-item"><strong>Parc Jingshan</strong> — sommet, en fin de journée</div>
+            <div class="spot-item"><strong>Temple du Ciel</strong> — Hall of Prayer for Good Harvests</div>
+            <div class="spot-item"><strong>Hutongs traditionnels</strong> — lumière du milieu de matinée</div>
+            <div class="spot-item"><strong>Wudaoying Hutong</strong> — cafés et boutiques discrètes</div>
+            <div class="spot-item"><strong>Palais d'Été</strong> — bateau sur le lac Kunming</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CULTURE : Histoire de l'islam + Adab + Phrases -->
+      <section class="trip-section" id="culture">
+        <div class="wrap">
+          <h2 class="trip-h2"><span class="emoji">☪️</span> Aller plus loin — culture &amp; adab</h2>
+          <p class="trip-sub">Comprendre où l'on met les pieds rend le voyage tellement plus riche</p>
+
+          <div class="culture-block">
+            <h3>Histoire de l'islam à Pékin &amp; en Chine</h3>
+            <p>L'islam est arrivé en Chine il y a plus de <strong>1 300 ans</strong>, principalement grâce aux commerçants arabes et persans venus par les anciennes routes commerciales. Durant la dynastie <strong>Tang (618-907)</strong>, les échanges entre la Chine et le monde musulman se sont intensifiés — au fil des siècles, des communautés musulmanes se sont installées dans différentes régions du pays.</p>
+
+            <h3>La communauté Hui (回族)</h3>
+            <p>La communauté musulmane la plus présente à Pékin. Musulmans chinois parlant majoritairement mandarin, ils mélangent traditions chinoises et religion musulmane, avec une forte présence dans la restauration halal. Le quartier de <strong>Niujie</strong> en est aujourd'hui le symbole vivant.</p>
+
+            <h3>Madhhab suivi</h3>
+            <p>La majorité des musulmans chinois suivent <strong>l'école hanafite</strong> — historiquement présente le long des anciennes routes commerciales reliant le monde musulman à l'Asie centrale et à la Chine. Dans la pratique quotidienne, on retrouve l'importance de la mosquée locale, le respect des anciens, l'attachement à la famille et la transmission des traditions religieuses.</p>
+          </div>
+
+          <h3 class="trip-h2" style="margin-top:36px;font-size:22px"><span class="emoji">🤍</span> Adab &amp; comportement</h3>
+          <div class="adab-grid" style="margin-top:12px">
+            <div class="adab-card">
+              <span class="adab-icon">🚶</span>
+              <h3>Dans les rues</h3>
+              <ul>
+                <li>Garder une attitude calme</li>
+                <li>Respecter les espaces publics</li>
+                <li>Être patient dans les endroits fréquentés</li>
+                <li>Éviter de parler fort dans les transports</li>
+              </ul>
+            </div>
+            <div class="adab-card">
+              <span class="adab-icon">🕌</span>
+              <h3>Dans les mosquées</h3>
+              <ul>
+                <li>Porter une tenue correcte</li>
+                <li>Respecter les horaires de prière</li>
+                <li>Éviter de déranger les fidèles</li>
+                <li>Demander avant de photographier</li>
+              </ul>
+            </div>
+            <div class="adab-card">
+              <span class="adab-icon">🤝</span>
+              <h3>Avec les habitants</h3>
+              <ul>
+                <li>La politesse est très appréciée</li>
+                <li>Un sourire vaut mille mots</li>
+                <li>Un effort pour communiquer va loin</li>
+                <li>Ne pas insister quand on refuse</li>
+              </ul>
+            </div>
+          </div>
+
+          <h3 class="trip-h2" style="margin-top:36px;font-size:22px"><span class="emoji">🗣️</span> Quelques mots utiles</h3>
+          <div class="phrase-grid" style="margin-top:12px">
+            <div class="phrase-card">
+              <p class="phrase-fr">Bonjour</p>
+              <p class="phrase-local">Nǐ hǎo</p>
+              <p class="phrase-native">你好</p>
+            </div>
+            <div class="phrase-card">
+              <p class="phrase-fr">Merci</p>
+              <p class="phrase-local">Xièxiè</p>
+              <p class="phrase-native">谢谢</p>
+            </div>
+            <div class="phrase-card">
+              <p class="phrase-fr">Excusez-moi / Pardon</p>
+              <p class="phrase-local">Duìbùqǐ</p>
+              <p class="phrase-native">对不起</p>
+            </div>
+            <div class="phrase-card">
+              <p class="phrase-fr">Combien ?</p>
+              <p class="phrase-local">Duōshǎo qián ?</p>
+              <p class="phrase-native">多少钱？</p>
+            </div>
+            <div class="phrase-card">
+              <p class="phrase-fr">Halal</p>
+              <p class="phrase-local">Qīngzhēn</p>
+              <p class="phrase-native">清真</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- HORAIRES DE PRIÈRE -->
+      <section class="trip-section" id="prieres">
+        <div class="wrap">
+          <h2 class="trip-h2"><span class="emoji">🕌</span> Horaires de prière</h2>
+          <p class="trip-sub">Pékin · 10 → 17 août 2026 (approximatifs)</p>
+          <div class="prayer-scroll">
+            <table class="prayer-table">
+              <thead><tr><th>Date</th><th>Fajr</th><th>Dhuhr</th><th>Asr</th><th>Maghrib</th><th>Isha</th></tr></thead>
+              <tbody>
+                <tr><td>10 août</td><td>03h56</td><td>12h18</td><td>16h02</td><td>19h21</td><td>20h40</td></tr>
+                <tr><td>11 août</td><td>03h57</td><td>12h18</td><td>16h01</td><td>19h20</td><td>20h39</td></tr>
+                <tr><td>12 août</td><td>03h58</td><td>12h18</td><td>16h00</td><td>19h18</td><td>20h38</td></tr>
+                <tr><td>13 août</td><td>03h59</td><td>12h18</td><td>15h59</td><td>19h17</td><td>20h36</td></tr>
+                <tr><td>14 août</td><td>04h00</td><td>12h18</td><td>15h58</td><td>19h15</td><td>20h35</td></tr>
+                <tr><td>15 août</td><td>04h01</td><td>12h17</td><td>15h57</td><td>19h14</td><td>20h33</td></tr>
+                <tr><td>16 août</td><td>04h02</td><td>12h17</td><td>15h56</td><td>19h12</td><td>20h32</td></tr>
+                <tr><td>17 août</td><td>04h03</td><td>12h17</td><td>15h55</td><td>19h11</td><td>20h30</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- VOLS -->
+      <section class="trip-section" id="vols">
+        <div class="wrap">
+          <h2 class="trip-h2"><span class="emoji">✈️</span> Billets d'avion</h2>
+          <p class="trip-sub">Paris CDG → Pékin-Capitale (PEK)</p>
+          <div class="trip-grid-2">
+            <div><p><strong>Compagnies recommandées :</strong></p><ul class="pill-list"><li>Air China</li><li>Turkish Airlines</li><li>Lufthansa</li><li>Emirates</li></ul></div>
+            <div><dl class="trip-facts" style="grid-template-columns:1fr 1fr;margin-top:0"><div class="trip-fact"><dt>Prix moyen A/R</dt><dd>700 – 850 € / pers.</dd></div><div class="trip-fact"><dt>Durée</dt><dd>11 – 14 h</dd></div></dl></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- MÉTÉO -->
+      <section class="trip-section" id="meteo">
+        <div class="wrap">
+          <h2 class="trip-h2"><span class="emoji">🌤️</span> Météo &amp; température</h2>
+          <p class="trip-sub">Août : chaud et humide</p>
+          <div class="trip-grid-2">
+            <div><dl class="trip-facts" style="grid-template-columns:repeat(3,1fr);margin-top:0"><div class="trip-fact"><dt>☀️ Matin</dt><dd>24°C</dd></div><div class="trip-fact"><dt>☀️ Après-midi</dt><dd>33°C</dd></div><div class="trip-fact"><dt>🌙 Soir</dt><dd>27°C</dd></div></dl></div>
+            <div><p><strong>À prévoir :</strong></p><ul class="pill-list"><li>Casquette</li><li>Lunettes de soleil</li><li>Crème solaire</li><li>Petit parapluie</li><li>Gourde réutilisable</li><li>Vêtements légers</li></ul></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- BUDGET SUR PLACE -->
+      <section class="trip-section" id="budget">
+        <div class="wrap">
+          <h2 class="trip-h2"><span class="emoji">💰</span> Budget conseillé sur place</h2>
+          <p class="trip-sub">Ordres de grandeur pour deux personnes, par jour</p>
+          <div class="budget-grid">
+            <div class="budget-card"><span class="icon">🍽️</span><div class="label">Repas</div><div class="amount">8 – 20 €</div></div>
+            <div class="budget-card"><span class="icon">🚇</span><div class="label">Métro</div><div class="amount">0,40 – 0,80 €</div></div>
+            <div class="budget-card"><span class="icon">🚕</span><div class="label">Taxi</div><div class="amount">5 – 15 €</div></div>
+            <div class="budget-card"><span class="icon">🎁</span><div class="label">Souvenirs</div><div class="amount">50 – 150 €</div></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TRANSPORTS & MONNAIE -->
+      <section class="trip-section" id="pratique">
+        <div class="wrap">
+          <div class="trip-grid-2">
+            <div>
+              <h2 class="trip-h2"><span class="emoji">🚇</span> Se déplacer</h2>
+              <p class="trip-sub">Métro simple &amp; économique</p>
+              <ul class="pill-list"><li>Carte métro rechargeable</li><li>Bus</li><li>Taxi officiel / Didi</li></ul>
+              <div class="callout callout-tip" style="margin-top:14px">
+                <strong>Nos conseils</strong>
+                Télécharge le plan hors ligne · prépare les adresses en chinois · garde toujours la carte de ton hôtel sur toi.
+              </div>
+            </div>
+            <div>
+              <h2 class="trip-h2"><span class="emoji">💱</span> Monnaie</h2>
+              <p class="trip-sub">Yuan chinois (CNY)</p>
+              <p>1 € ≈ <strong>8 CNY</strong> (variable). Les paiements par carte ne sont pas acceptés partout — privilégie <strong>WeChat Pay</strong> ou <strong>Alipay</strong>, à configurer avant le départ.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- APPS -->
+      <section class="trip-section" id="apps">
+        <div class="wrap">
+          <h2 class="trip-h2"><span class="emoji">📱</span> Applications utiles</h2>
+          <ul class="pill-list"><li>📱 WeChat</li><li>📱 Alipay</li><li>📱 Maps.me</li><li>📱 Google Traduction (hors ligne)</li><li>🕌 Muslim Pro</li></ul>
+          <div class="callout callout-warning" style="margin-top:14px">
+            <strong>Attention</strong>
+            Google, WhatsApp, Instagram et Facebook sont limités en Chine. Installe un <strong>VPN</strong> et prépare tes solutions <strong>avant</strong> le départ.
+          </div>
+        </div>
+      </section>
+
+      <!-- ARNAQUES -->
+      <section class="trip-section" id="arnaques">
+        <div class="wrap">
+          <h2 class="trip-h2"><span class="emoji">🚨</span> Arnaques à éviter</h2>
+          <p class="trip-sub">Les classiques, à connaître pour ne pas se faire avoir</p>
+          <ul class="scam-list">
+            <li><strong>Faux étudiants</strong> proposant une cérémonie du thé « traditionnelle » qui se termine avec une addition très salée.</li>
+            <li><strong>Faux taxis devant l'aéroport</strong> — utilise toujours la file officielle ou Didi.</li>
+            <li><strong>Vendeurs trop insistants</strong> près des sites touristiques — un « non merci » ferme et on continue son chemin.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- INFOS -->
+      <section class="trip-section" id="infos">
+        <div class="wrap">
+          <h2 class="trip-h2"><span class="emoji">⚠️</span> Bon à savoir avant de partir</h2>
+          <ul class="check-list">
+            <li>Passeport valable au moins 6 mois</li>
+            <li>Vérifier les conditions d'entrée avant le départ</li>
+            <li>L'eau du robinet n'est pas potable</li>
+            <li>VPN à installer avant l'arrivée</li>
+            <li>Garder l'adresse de l'hôtel en chinois sur soi</li>
+            <li>Les paiements par carte ne sont pas acceptés partout</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- VALISE -->
+      <section class="trip-section" id="valise">
+        <div class="wrap">
+          <h2 class="trip-h2"><span class="emoji">🎒</span> La valise idéale</h2>
+          <ul class="check-list">
+            <li>Passeport</li><li>Adaptateur électrique</li><li>Batterie externe</li>
+            <li>Chaussures confortables</li><li>Vêtements légers</li><li>Casquette &amp; crème solaire</li>
+            <li>Gourde réutilisable</li><li>Petit sac à dos</li><li>Médicaments personnels</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- CONSEIL EXCLUSIF + MOT DE L'AGENCE -->
+      <section class="trip-section" id="agence">
+        <div class="wrap">
+          <h2 class="trip-h2"><span class="emoji">💎</span> Un dernier mot</h2>
+          <div class="callout callout-exclusive">
+            <strong>Le conseil exclusif d'Amana</strong>
+            « Lève-toi tôt pour les grandes visites, surtout la Grande Muraille. Les premières heures offrent une lumière magnifique, moins de visiteurs et une atmosphère beaucoup plus agréable. Mais prends aussi le temps de sortir des grands monuments : une promenade dans Niujie ou dans les hutongs permet de découvrir un Pékin plus authentique, entre traditions chinoises et héritage musulman. »
+          </div>
+          <div class="agence-word">
+            <p>Nous te souhaitons un merveilleux séjour à Pékin.</p>
+            <p>Cette ville raconte une histoire unique : celle d'un empire ancien, d'une civilisation millénaire et d'une communauté musulmane présente depuis plus de <strong>1 300 ans</strong>.</p>
+            <p>Prends le temps de découvrir les monuments, de goûter la cuisine locale, d'échanger avec les habitants — et de profiter des petits moments qui rendent un voyage inoubliable.</p>
+            <p class="signature">Bon voyage ✈️🇨🇳 — L'équipe Amana Trips</p>
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+    <div class="wrap">
+      <a class="carnet-teaser" href="carnet.html?voyage=pekin">
+        <span class="teaser-icon" aria-hidden="true">📖</span>
+        <div>
+          <h3>Ton carnet de souvenirs</h3>
+          <p>Note tes meilleurs moments à ton retour — six questions, sauvegardé sur ton navigateur.</p>
+        </div>
+        <span class="arrow">Ouvrir →</span>
+      </a>
+    </div>
+
+    <section class="trip-cta">
+      <div class="wrap">
+        <div class="confirm-seal" data-seal-big aria-hidden="true" style="width:88px;height:88px;margin:0 auto 18px;color:var(--or-muet)"></div>
+        <h2>Envie de ce voyage, ou d'un sur mesure ?</h2>
+        <p>On adapte tout à ton groupe, tes dates et ton budget. Réponse dans l'heure, proposition complète sous 24&nbsp;h.</p>
+        <button class="btn btn-primary" data-match="Pékin, Chine">Demander ce voyage</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="brand-word footer-word"><span class="brand-amana">Amana</span><span class="brand-trips">Trips</span></span>
+          <p>Le voyage qu'on te confie, en toute confiance.<br>Réponse dans l'heure · proposition sous 24&nbsp;h.</p>
+          <div class="footer-social">
+            <a href="https://instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"/></svg></a>
+            <a href="https://tiktok.com/" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M16.5 3c.3 2.1 1.5 3.5 3.5 3.7v2.4c-1.3.1-2.5-.3-3.6-1v5.9c0 3.2-2.4 5.5-5.4 5.5C8 21.4 6 19.3 6 16.6c0-2.8 2.3-4.9 5.2-4.6v2.5c-.4-.1-.9-.2-1.3-.1-1.2.2-2 1.1-1.9 2.4.1 1.2 1.1 2 2.3 1.9 1.3-.1 2.1-1.1 2.1-2.5V3h2.1Z"/></svg></a>
+            <a href="mailto:mebroukhafsaa@gmail.com,info@mohamedmokhtari.com" aria-label="Email"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
+          </div>
+        </div>
+        <nav class="footer-links" aria-label="Pied de page">
+          <p class="footer-col-title">Explorer</p>
+          <a href="voyages.html">Voyages</a><a href="inspirations.html">Inspirations</a><a href="index.html#tarifs">Tarifs</a>
+        </nav>
+        <nav class="footer-links" aria-label="Commencer">
+          <p class="footer-col-title">Commencer</p>
+          <a href="#" data-open="parcours3">Demander un voyage</a><a href="mailto:mebroukhafsaa@gmail.com,info@mohamedmokhtari.com">Nous écrire</a>
+        </nav>
+      </div>
+      <div class="footer-bottom"><p>© <span id="year"></span> Amana Trips — Tous droits réservés.</p><a href="mentions-legales.html">Mentions légales</a></div>
+    </div>
+  </footer>
+
+  <div class="modal-overlay" id="parcours3" role="dialog" aria-modal="true" aria-labelledby="p3Title" hidden>
+    <div class="modal-card ticket">
+      <span class="ticket-perf" aria-hidden="true"></span>
+      <button class="modal-close" data-close aria-label="Fermer">✕</button>
+      <div class="modal-body">
+        <p class="ticket-ref">DEMANDE — SUR-MESURE</p>
+        <h2 id="p3Title" class="modal-title">Raconte-nous ton voyage</h2>
+        <p class="modal-lead">On te répond dans l'heure, avec ta proposition complète sous 24&nbsp;h.</p>
+        <form id="surMesureForm" class="form-grid" novalidate>
+          <label class="field"><span>Prénom</span><input type="text" name="nom" required autocomplete="given-name" /></label>
+          <label class="field"><span>Email</span><input type="email" name="email" required autocomplete="email" /></label>
+          <label class="field"><span>Nombre de personnes</span><input type="number" name="personnes" min="1" placeholder="Ex : 4" /></label>
+          <label class="field"><span>Destination</span><input type="text" name="destination" placeholder="Ou « je ne sais pas encore »" /></label>
+          <label class="field"><span>Budget approximatif</span><input type="text" name="budget" placeholder="Ex : 800 € / personne" /></label>
+          <label class="field"><span>Type d'hébergement</span><select name="hebergement"><option value="">Choisir…</option><option>Hôtel</option><option>Location</option><option>Peu importe</option></select></label>
+          <label class="field field-full"><span>Formule souhaitée</span><select name="offre"><option value="">Je ne sais pas encore</option><option>Essentiel — 49 €</option><option>Sur-Mesure — 99 €</option></select></label>
+          <label class="field field-full"><span>Tes envies &amp; contraintes</span><textarea name="message" rows="4" placeholder="Rythme enfant, accessibilité, occasion spéciale, ambiance recherchée…"></textarea></label>
+          <button type="submit" class="btn btn-primary btn-block">Envoyer ma demande</button>
+        </form>
+      </div>
+    </div>
+  </div>
+  <div class="confirm-overlay" id="confirmOverlay" role="dialog" aria-modal="true" aria-labelledby="confirmTitle" hidden>
+    <div class="confirm-inner">
+      <div class="confirm-seal" data-seal-big aria-hidden="true"></div>
+      <h2 id="confirmTitle" class="confirm-title">Ta demande est scellée.</h2>
+      <p class="confirm-text" id="confirmText">Tu reçois ta proposition sous 24&nbsp;h. On t'a envoyé une confirmation par email.</p>
+      <button class="btn btn-outline" data-close>Fermer</button>
+    </div>
+  </div>
+
+  <script>
+    window.AMANA_TRIP = {
+      center: [39.95, 116.40], zoom: 10,
+      places: [
+        { name: "Wangfujing", cat: "activite", day: 1, coords: [39.9149, 116.4109] },
+        { name: "Place Tian'anmen", cat: "activite", day: 2, coords: [39.9055, 116.3976] },
+        { name: "Cité Interdite", cat: "activite", day: 2, coords: [39.9163, 116.3972] },
+        { name: "Parc Jingshan", cat: "activite", day: 2, coords: [39.9236, 116.3944] },
+        { name: "Grande Muraille (Mutianyu)", cat: "activite", day: 3, coords: [40.4319, 116.5704] },
+        { name: "Temple du Ciel", cat: "activite", day: 4, coords: [39.8823, 116.4066] },
+        { name: "Marché Hongqiao", cat: "activite", day: 4, coords: [39.8829, 116.4148] },
+        { name: "Palais d'Été", cat: "activite", day: 5, coords: [39.9999, 116.2755] },
+        { name: "Lac Kunming", cat: "activite", day: 5, coords: [39.9920, 116.2700] },
+        { name: "Hutongs (Wudaoying)", cat: "activite", day: 6, coords: [39.9440, 116.4130] },
+        { name: "Zoo de Pékin (pandas)", cat: "activite", day: 7, coords: [39.9420, 116.3390] },
+        { name: "Silk Market", cat: "activite", day: 7, coords: [39.9098, 116.4590] },
+        { name: "Mosquée de Niujie", cat: "mosquee", coords: [39.8869, 116.3625] },
+        { name: "Mosquée de Madian", cat: "mosquee", coords: [39.9720, 116.3760] },
+        { name: "Mosquée Dongsi", cat: "mosquee", coords: [39.9250, 116.4180] },
+        { name: "Hong Bin Lou", cat: "restaurant", coords: [39.9080, 116.3560] },
+        { name: "Dong Lai Shun", cat: "restaurant", coords: [39.9150, 116.4100] },
+        { name: "Niujie Halal Restaurant", cat: "restaurant", coords: [39.8869, 116.3630] },
+        { name: "Jin Shun Halal", cat: "restaurant", coords: [39.9200, 116.3900] }
+      ]
+    };
+  </script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="script.js"></script>
+  <script src="voyages.js"></script>
+</body>
+</html>

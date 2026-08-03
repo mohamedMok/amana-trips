@@ -1,0 +1,303 @@
+<!--
+  AMANA TRIPS — Page Inspirations (dédiée)
+  Réutilise style.css et script.js. Les illustrations de destination sont
+  injectées par script.js (remplaçables par de vraies photos via AMANA_PHOTOS).
+-->
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Nos inspirations de voyage — Santorin, Le Cap, Abu Dhabi. Des séjours pensés pour les familles, couples et groupes musulmans." />
+  <meta name="theme-color" content="#1E2A38" />
+  <title>Inspirations — Amana Trips</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-R1YTBPE7ZH"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-R1YTBPE7ZH');
+  </script>
+</head>
+<body>
+
+  <!-- Sceau Amana (défini une fois) -->
+  <svg width="0" height="0" aria-hidden="true" style="position:absolute">
+    <defs>
+      <g id="amana-seal-mark">
+        <circle cx="60" cy="60" r="57" fill="none" stroke="currentColor" stroke-width="2"/>
+        <circle cx="60" cy="60" r="49" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="2 4"/>
+        <path id="amana-seal-arc-top" d="M 18 60 A 42 42 0 0 1 102 60" fill="none"/>
+        <path id="amana-seal-arc-bot" d="M 102 60 A 42 42 0 0 1 18 60" fill="none"/>
+        <text font-family="'IBM Plex Mono', monospace" font-size="8.5" letter-spacing="3" fill="currentColor">
+          <textPath href="#amana-seal-arc-top" startOffset="50%" text-anchor="middle">AMANA · TRIPS</textPath>
+        </text>
+        <text font-family="'IBM Plex Mono', monospace" font-size="7" letter-spacing="3" fill="currentColor">
+          <textPath href="#amana-seal-arc-bot" startOffset="50%" text-anchor="middle">أمانة · CONFIANCE</textPath>
+        </text>
+        <g stroke="currentColor" stroke-width="1.4" fill="currentColor">
+          <polygon points="60,26 65,60 60,58 55,60" />
+          <polygon points="60,94 55,60 60,62 65,60" opacity="0.75"/>
+          <polygon points="26,60 60,55 58,60 60,65" opacity="0.6"/>
+          <polygon points="94,60 60,65 62,60 60,55" opacity="0.6"/>
+          <polygon points="38,38 60,60 56,58 58,56" opacity="0.5"/>
+          <polygon points="82,82 60,60 64,62 62,64" opacity="0.5"/>
+          <polygon points="82,38 60,60 62,56 64,58" opacity="0.5"/>
+          <polygon points="38,82 60,60 58,64 56,62" opacity="0.5"/>
+        </g>
+        <circle cx="60" cy="60" r="5" fill="none" stroke="currentColor" stroke-width="2"/>
+        <circle cx="60" cy="60" r="1.6" fill="currentColor"/>
+      </g>
+    </defs>
+  </svg>
+
+  <!-- HEADER (identique à l'accueil) -->
+  <header class="site-header scrolled" id="siteHeader">
+    <div class="wrap header-inner">
+      <a href="index.html" class="brand" aria-label="Amana Trips — accueil">
+        <span class="brand-mark" aria-hidden="true">
+          <svg class="logo-mark" viewBox="0 0 120 124" width="42" height="43">
+            <path d="M60 14 A44 44 0 0 0 26 86" fill="none" stroke="#C1652F" stroke-width="4.5" stroke-linecap="round"/>
+            <path d="M60 14 A44 44 0 0 1 94 86" fill="none" stroke="#85B7EB" stroke-width="4.5" stroke-linecap="round"/>
+            <circle cx="60" cy="58" r="37" fill="none" stroke="#6B3F1D" stroke-width="1" stroke-dasharray="1.5 4.5" opacity="0.6"/>
+            <g stroke="#412402" stroke-width="0.4" stroke-linejoin="round">
+              <polygon points="82,36 60,58 58,54" fill="#C1652F" opacity="0.85"/>
+              <polygon points="38,36 60,58 62,54" fill="#C1652F" opacity="0.85"/>
+              <polygon points="82,80 60,58 58,62" fill="#C1652F" opacity="0.85"/>
+              <polygon points="38,80 60,58 62,62" fill="#C1652F" opacity="0.85"/>
+              <polygon points="60,22 57,58 60,58" fill="#8A4A22"/>
+              <polygon points="60,22 63,58 60,58" fill="#C1652F"/>
+              <polygon points="60,94 63,58 60,58" fill="#8A4A22"/>
+              <polygon points="60,94 57,58 60,58" fill="#C1652F"/>
+              <polygon points="24,58 60,55 60,58" fill="#8A4A22"/>
+              <polygon points="24,58 60,61 60,58" fill="#C1652F"/>
+              <polygon points="96,58 60,61 60,58" fill="#8A4A22"/>
+              <polygon points="96,58 60,55 60,58" fill="#C1652F"/>
+            </g>
+            <circle cx="60" cy="58" r="6" fill="#F3E9DA" stroke="#412402" stroke-width="2"/>
+            <circle cx="60" cy="58" r="1.8" fill="#412402"/>
+            <path d="M22 90 C 30 120 90 120 98 90 C 90 104 72 108 60 108 C 48 108 30 104 22 90 Z" fill="#6B3F1D"/>
+          </svg>
+        </span>
+        <span class="brand-word">
+          <span class="brand-amana">Amana</span><span class="brand-trips">Trips</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="voyages.html">Voyages</a>
+        <a href="inspirations.html" aria-current="page">Inspirations</a>
+        <a href="index.html#tarifs">Tarifs</a>
+      </nav>
+
+      <button class="btn btn-primary btn-sm header-cta" data-open="parcours3">Commencer mon voyage</button>
+      <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO de page -->
+    <section class="insp-hero">
+      <div class="wrap">
+        <p class="eyebrow">أمانة · Inspirations</p>
+        <h1>Trois façons de partir,<br>mille raisons de le vivre.</h1>
+        <p>On ne t'assomme pas d'un catalogue. Voici trois voyages qu'on aime, déjà pensés dans les moindres détails — le halal, les horaires de prière et les bonnes adresses sont compris, à chaque fois.</p>
+      </div>
+    </section>
+
+    <!-- LISTE DÉTAILLÉE -->
+    <section class="section insp-list">
+      <div class="wrap">
+
+        <!-- Santorin -->
+        <article class="ticket insp-card">
+          <div class="insp-media" data-img="santorin">
+            <span class="ticket-seal ticket-seal-lg" data-seal aria-hidden="true"></span>
+          </div>
+          <div class="insp-body">
+            <p class="ticket-ref">GR · SANTORIN — 5 JOURS · COUPLES</p>
+            <h2 class="ticket-title">Escapade sérénité en couple</h2>
+            <p class="ticket-quote">« Ruelles blanches, silence du soir, mer Égée. »</p>
+            <dl class="insp-program">
+              <dt>Programme type</dt>
+              <dd>Oia pour les couchers de soleil, Fira et ses restaurants halal-friendly en bord de falaise, une excursion en bateau vers les criques volcaniques, et des journées libres pour souffler.</dd>
+              <dt>Hébergement</dt>
+              <dd>Sélectionné pour l'intimité — vue mer, terrasse privée — plutôt que pour l'animation.</dd>
+            </dl>
+            <p class="insp-reassure"><span data-seal class="mini-seal" aria-hidden="true"></span> Horaires de prière calculés selon le fuseau local, ajoutés au planning jour par jour.</p>
+            <button class="btn btn-primary" data-match="Santorin, Grèce">Je veux ce voyage</button>
+          </div>
+        </article>
+
+        <!-- Le Cap -->
+        <article class="ticket insp-card">
+          <div class="insp-media" data-img="lecap">
+            <span class="ticket-seal ticket-seal-lg" data-seal aria-hidden="true"></span>
+          </div>
+          <div class="insp-body">
+            <p class="ticket-ref">ZA · LE CAP — 7 JOURS · GROUPES &amp; FAMILLES</p>
+            <h2 class="ticket-title">Aventure entre amies</h2>
+            <p class="ticket-quote">« Pingouins, safari au coucher du soleil, Bo-Kaap. »</p>
+            <dl class="insp-program">
+              <dt>Programme type</dt>
+              <dd>Boulders Beach et ses pingouins, un safari de 2 jours dans une réserve proche (Aquila ou similaire) avec restauration halal prévue à l'avance, une journée à Table Mountain, le marché local et le quartier de Bo-Kaap — fort ancrage musulman, restaurants halal nombreux.</dd>
+              <dt>Sécurité du groupe</dt>
+              <dd>Transport privé plutôt que transports en commun de nuit, pensé en amont.</dd>
+            </dl>
+            <p class="insp-reassure"><span data-seal class="mini-seal" aria-hidden="true"></span> Répartition claire du budget pour éviter les tensions entre participantes aux moyens différents.</p>
+            <button class="btn btn-primary" data-match="Le Cap, Afrique du Sud">Je veux ce voyage</button>
+          </div>
+        </article>
+
+        <!-- Abu Dhabi -->
+        <article class="ticket insp-card">
+          <div class="insp-media" data-img="abudhabi">
+            <span class="ticket-seal ticket-seal-lg" data-seal aria-hidden="true"></span>
+          </div>
+          <div class="insp-body">
+            <p class="ticket-ref">AE · ABU DHABI — 5 JOURS · FAMILLES</p>
+            <h2 class="ticket-title">Cocon familial</h2>
+            <p class="ticket-quote">« Grande Mosquée, désert en douceur, rythme doux. »</p>
+            <dl class="insp-program">
+              <dt>Programme type</dt>
+              <dd>Visite de la Grande Mosquée Sheikh Zayed (poussette autorisée), soirée désert avec dîner sous tente et coussins pour un rythme calme adapté aux tout-petits, une journée piscine/plage en bord d'hôtel familial, et un marché couvert pour une sortie courte et facile.</dd>
+              <dt>Confort enfant</dt>
+              <dd>Hébergements avec kitchenette ou service de chambre halal garanti, distances courtes entre les activités.</dd>
+            </dl>
+            <p class="insp-reassure"><span data-seal class="mini-seal" aria-hidden="true"></span> Une destination où la pratique religieuse ne demande aucun effort — mosquées partout, halal par défaut.</p>
+            <button class="btn btn-primary" data-match="Abu Dhabi, Émirats arabes unis">Je veux ce voyage</button>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- GALERIE D'AMBIANCES -->
+    <section class="section ambiance">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow eyebrow-dark">Ambiances</p>
+          <h2 class="section-title">Et si on partait d'une envie&nbsp;?</h2>
+          <p class="section-lead">Dis-nous seulement l'atmosphère que tu cherches — on construit le reste autour.</p>
+        </header>
+        <div class="ambiance-grid">
+          <article class="ambiance-card" data-img="abudhabi">
+            <div class="amb-inner">
+              <h3>Sérénité &amp; golden hour</h3>
+              <p>Couchers de soleil, lieux de prière, lumière chaude et calme du soir.</p>
+            </div>
+          </article>
+          <article class="ambiance-card" data-img="lecap">
+            <div class="amb-inner">
+              <h3>Nature &amp; grands espaces</h3>
+              <p>Safaris, plages sauvages, montagnes — pour respirer loin de tout.</p>
+            </div>
+          </article>
+          <article class="ambiance-card" data-img="santorin">
+            <div class="amb-inner">
+              <h3>Douceur en bord de mer</h3>
+              <p>Ruelles paisibles, eau turquoise, intimité et repos.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section class="insp-cta">
+      <div class="wrap">
+        <div class="confirm-seal" data-seal-big aria-hidden="true" style="width:96px;height:96px;margin:0 auto 20px;color:var(--or-muet)"></div>
+        <h2>Aucune de ces trois&nbsp;? Raconte-nous la tienne.</h2>
+        <p>Tu remplis, on cherche, on prépare tout. Réponse dans l'heure, proposition complète sous 24&nbsp;h.</p>
+        <button class="btn btn-primary" data-open="parcours3">Envoyer ma demande</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER (identique à l'accueil) -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="brand-word footer-word"><span class="brand-amana">Amana</span><span class="brand-trips">Trips</span></span>
+          <p>Le voyage qu'on te confie, en toute confiance.<br>Réponse dans l'heure · proposition sous 24&nbsp;h.</p>
+          <div class="footer-social">
+            <a href="https://instagram.com/" target="_blank" rel="noopener" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"/></svg>
+            </a>
+            <a href="https://tiktok.com/" target="_blank" rel="noopener" aria-label="TikTok">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M16.5 3c.3 2.1 1.5 3.5 3.5 3.7v2.4c-1.3.1-2.5-.3-3.6-1v5.9c0 3.2-2.4 5.5-5.4 5.5C8 21.4 6 19.3 6 16.6c0-2.8 2.3-4.9 5.2-4.6v2.5c-.4-.1-.9-.2-1.3-.1-1.2.2-2 1.1-1.9 2.4.1 1.2 1.1 2 2.3 1.9 1.3-.1 2.1-1.1 2.1-2.5V3h2.1Z"/></svg>
+            </a>
+            <a href="mailto:mebroukhafsaa@gmail.com,info@mohamedmokhtari.com" aria-label="Email">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+            </a>
+          </div>
+        </div>
+        <nav class="footer-links" aria-label="Pied de page">
+          <p class="footer-col-title">Explorer</p>
+          <a href="inspirations.html">Inspirations</a>
+          <a href="index.html#service">Comment ça marche</a>
+          <a href="index.html#tarifs">Tarifs</a>
+        </nav>
+        <nav class="footer-links" aria-label="Commencer">
+          <p class="footer-col-title">Commencer</p>
+          <a href="#" data-open="parcours3">Demander un voyage</a>
+          <a href="mailto:mebroukhafsaa@gmail.com,info@mohamedmokhtari.com">Nous écrire</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="year"></span> Amana Trips — Tous droits réservés.</p>
+        <a href="mentions-legales.html">Mentions légales</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- PARCOURS 3 — formulaire (identique à l'accueil) -->
+  <div class="modal-overlay" id="parcours3" role="dialog" aria-modal="true" aria-labelledby="p3Title" hidden>
+    <div class="modal-card ticket">
+      <span class="ticket-perf" aria-hidden="true"></span>
+      <button class="modal-close" data-close aria-label="Fermer">✕</button>
+      <div class="modal-body">
+        <p class="ticket-ref">DEMANDE — SUR-MESURE</p>
+        <h2 id="p3Title" class="modal-title">Raconte-nous ton voyage</h2>
+        <p class="modal-lead">On te répond dans l'heure, avec ta proposition complète sous 24&nbsp;h.</p>
+        <form id="surMesureForm" class="form-grid" novalidate>
+          <label class="field"><span>Prénom</span><input type="text" name="nom" required autocomplete="given-name" /></label>
+          <label class="field"><span>Email</span><input type="email" name="email" required autocomplete="email" /></label>
+          <label class="field"><span>Nombre de personnes</span><input type="number" name="personnes" min="1" placeholder="Ex : 4" /></label>
+          <label class="field"><span>Destination</span><input type="text" name="destination" placeholder="Ou « je ne sais pas encore »" /></label>
+          <label class="field"><span>Budget approximatif</span><input type="text" name="budget" placeholder="Ex : 800 € / personne" /></label>
+          <label class="field"><span>Type d'hébergement</span>
+            <select name="hebergement"><option value="">Choisir…</option><option>Hôtel</option><option>Location</option><option>Peu importe</option></select>
+          </label>
+          <label class="field field-full"><span>Formule souhaitée</span>
+            <select name="offre"><option value="">Je ne sais pas encore</option><option>Essentiel — 49 €</option><option>Sur-Mesure — 99 €</option></select>
+          </label>
+          <label class="field field-full"><span>Tes envies &amp; contraintes</span>
+            <textarea name="message" rows="4" placeholder="Rythme enfant, accessibilité, occasion spéciale, ambiance recherchée…"></textarea></label>
+          <button type="submit" class="btn btn-primary btn-block">Envoyer ma demande</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- CONFIRMATION -->
+  <div class="confirm-overlay" id="confirmOverlay" role="dialog" aria-modal="true" aria-labelledby="confirmTitle" hidden>
+    <div class="confirm-inner">
+      <div class="confirm-seal" data-seal-big aria-hidden="true"></div>
+      <h2 id="confirmTitle" class="confirm-title">Ta demande est scellée.</h2>
+      <p class="confirm-text" id="confirmText">Tu reçois ta proposition sous 24&nbsp;h. On t'a envoyé une confirmation par email.</p>
+      <button class="btn btn-outline" data-close>Fermer</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
