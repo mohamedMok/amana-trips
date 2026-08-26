@@ -29,9 +29,9 @@ const AMANA_CONFIG = {
 --------------------------------------------------------------------------- */
 const AMANA_PHOTOS = {
   hero:     "",
-  santorin: "",
-  lecap:    "",
-  abudhabi: "",
+  santorin: "assets/santorin.jpg",
+  lecap:    "assets/lecap.jpg",
+  abudhabi: "assets/abudhabi.jpg",
 };
 
 (function () {
